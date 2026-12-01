@@ -31,6 +31,28 @@
     tuile(tu, nf(d.jackpot), "pièces dans la cagnotte");
     tuile(tu, nf(d.chat) + " – " + nf(d.ia), "le chat contre l'IA");
     if (d.coupe) tuile(tu, d.coupe, "dernier vainqueur de la coupe du soir");
+    if (d.roster) tuile(tu, nf(d.roster), "combattants au roster");
+    if (d.arenes) tuile(tu, nf(d.arenes), "arènes en rotation");
+
+    // Plateau tournant (01/12/2026) : textContent partout, comme le reste de la page.
+    var sp = $("tb-plateau-bloc"), tpl = $("tb-plateau");
+    if (sp && tpl) {
+      vider(tpl);
+      (d.plateau || []).forEach(function (u) {
+        var tr = document.createElement("tr");
+        cellule(tr, u.nom); cellule(tr, u.univers || "–"); cellule(tr, u.palier === "?" ? "placement" : u.palier);
+        cellule(tr, u.depuis ? new Date(u.depuis * 1000).toLocaleString("fr-FR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) : "–", true);
+        tpl.appendChild(tr);
+      });
+      sp.hidden = !tpl.firstChild;
+      var info = $("tb-plateau-info");
+      if (info) {
+        var morceaux = [];
+        if (d.univers && d.univers.length) morceaux.push("Univers en jeu : " + d.univers.join(", ") + ".");
+        if (d.prochain_echange) morceaux.push("Prochain échange de combattants vers " + new Date(d.prochain_echange * 1000).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" }) + ".");
+        info.textContent = morceaux.join(" ");
+      }
+    }
 
     var tl = $("tb-ligue"); vider(tl);
     (d.ligue || []).forEach(function (u, i) {

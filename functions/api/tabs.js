@@ -68,6 +68,16 @@ export function nettoyer(brut) {
     chat: entier(o.chat, 0, 1e7),
     ia: entier(o.ia, 0, 1e7),
     combats_total: entier(o.combats_total, 0, 1e9),
+    // 01/12/2026 : roster tournant. Le plateau = les combattants tirés en ce moment par la ligue ;
+    // les arènes et les univers changent tout seuls côté live. Mêmes règles : liste blanche, bornes.
+    roster: entier(o.roster, 0, 1e5),
+    arenes: entier(o.arenes, 0, 1e4),
+    prochain_echange: entier(o.prochain_echange, 0, 4102444800),
+    univers: liste(o.univers, 12).map((u) => texte(u, 30)).filter(Boolean),
+    plateau: liste(o.plateau, 80).map((u) => ({
+      nom: texte(u && u.nom), palier: texte(u && u.palier, 2), univers: texte(u && u.univers, 30),
+      depuis: entier(u && u.depuis, 0, 4102444800),
+    })),
   };
 }
 
