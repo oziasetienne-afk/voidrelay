@@ -44,24 +44,24 @@
   "cycles": {
     "_source": "warframestat",
     "cambion": {
-      "expiryUtc": "2026-12-16T17:42:00.000Z",
+      "expiryUtc": "2026-12-17T01:12:00.000Z",
       "state": "fass",
-      "timeLeftSeconds": 1597
+      "timeLeftSeconds": 3930
     },
     "cetus": {
-      "expiryUtc": "2026-12-16T17:42:00.000Z",
+      "expiryUtc": "2026-12-17T01:12:00.000Z",
       "state": "day",
-      "timeLeftSeconds": 1597
+      "timeLeftSeconds": 3930
     },
     "earth": {
-      "expiryUtc": "2026-12-16T20:00:00.854Z",
+      "expiryUtc": "2026-12-17T04:00:00.214Z",
       "state": "day",
-      "timeLeftSeconds": 9878
+      "timeLeftSeconds": 14011
     },
     "vallis": {
-      "expiryUtc": "2026-12-16T16:40:08.000Z",
+      "expiryUtc": "2026-12-17T00:13:28.000Z",
       "state": "cold",
-      "timeLeftSeconds": 0
+      "timeLeftSeconds": 418
     }
   },
   "darvo": {
@@ -71,8 +71,8 @@
     "item": "Kestrel",
     "originalPlat": 150,
     "salePlat": 105,
-    "sold": 3,
-    "stockLeft": 297,
+    "sold": 7,
+    "stockLeft": 293,
     "total": 300
   },
   "events": [
@@ -87,336 +87,323 @@
   ],
   "fissures": {
     "byTier": {
-      "Axi": 7,
-      "Lith": 9,
-      "Meso": 6,
+      "Axi": 6,
+      "Lith": 6,
+      "Meso": 5,
       "Neo": 5,
       "Omnia": 4,
       "Requiem": 4
     },
-    "count": 35,
+    "count": 30,
     "list": [
       {
-        "endUtc": "2026-12-16T16:43:59.388Z",
+        "endUtc": "2026-12-17T00:13:59.616Z",
         "hard": false,
-        "missionType": "Sabotage",
-        "node": "Rusalka (Sedna)",
-        "tier": "Axi"
+        "missionType": "Alchemy",
+        "node": "Cambire (Deimos)",
+        "tier": "Omnia"
       },
       {
-        "endUtc": "2026-12-16T16:39:15.572Z",
-        "hard": false,
-        "missionType": "Disruption",
-        "node": "Olympus (Mars)",
+        "endUtc": "2026-12-17T00:20:06.312Z",
+        "hard": true,
+        "missionType": "Excavation",
+        "node": "Kiliken (Venus)",
         "tier": "Lith"
       },
       {
-        "endUtc": "2026-12-16T16:53:07.336Z",
+        "endUtc": "2026-12-17T00:15:51.897Z",
+        "hard": true,
+        "missionType": "Extermination",
+        "node": "Mariana (Earth)",
+        "tier": "Lith"
+      },
+      {
+        "endUtc": "2026-12-17T00:10:23.775Z",
         "hard": false,
         "missionType": "Mobile Defense",
         "node": "Aphrodite (Venus)",
         "tier": "Lith"
       },
       {
-        "endUtc": "2026-12-16T16:52:17.779Z",
-        "hard": true,
-        "missionType": "Defense",
-        "node": "Taranis (Void)",
-        "tier": "Axi"
-      },
-      {
-        "endUtc": "2026-12-16T16:46:51.283Z",
-        "hard": true,
-        "missionType": "Extermination",
-        "node": "Acheron (Pluto)",
-        "tier": "Axi"
-      },
-      {
-        "endUtc": "2026-12-16T16:41:33.134Z",
-        "hard": true,
-        "missionType": "Alchemy",
-        "node": "Cambire (Deimos)",
-        "tier": "Omnia"
-      },
-      {
-        "endUtc": "2026-12-16T17:27:56.305Z",
-        "hard": true,
-        "missionType": "Survival",
-        "node": "Draco (Ceres)",
-        "tier": "Meso"
-      },
-      {
-        "endUtc": "2026-12-16T17:06:24.578Z",
+        "endUtc": "2026-12-17T00:46:36.364Z",
         "hard": false,
         "missionType": "Spy",
-        "node": "Bode (Ceres)",
-        "tier": "Meso"
+        "node": "Cambria (Earth)",
+        "tier": "Lith"
       },
       {
-        "endUtc": "2026-12-16T17:04:20.913Z",
-        "hard": false,
-        "missionType": "Defense",
-        "node": "Io (Jupiter)",
-        "tier": "Meso"
-      },
-      {
-        "endUtc": "2026-12-16T16:43:25.721Z",
-        "hard": false,
-        "missionType": "Defense",
-        "node": "Helene (Saturn)",
-        "tier": "Meso"
-      },
-      {
-        "endUtc": "2026-12-16T17:34:08.610Z",
-        "hard": true,
-        "missionType": "Rescue",
-        "node": "Triton (Neptune)",
-        "tier": "Neo"
-      },
-      {
-        "endUtc": "2026-12-16T17:40:10.671Z",
-        "hard": true,
-        "missionType": "Interception",
-        "node": "Umbriel (Uranus)",
-        "tier": "Neo"
-      },
-      {
-        "endUtc": "2026-12-16T17:47:25.563Z",
-        "hard": false,
-        "missionType": "Defense",
-        "node": "TauNode155",
-        "tier": "Omnia"
-      },
-      {
-        "endUtc": "2026-12-16T17:37:55.461Z",
-        "hard": false,
-        "missionType": "Defense",
-        "node": "Paimon (Europa)",
-        "tier": "Neo"
-      },
-      {
-        "endUtc": "2026-12-16T17:20:46.635Z",
-        "hard": false,
-        "missionType": "Survival",
-        "node": "Persto (Deimos)",
-        "tier": "Omnia"
-      },
-      {
-        "endUtc": "2026-12-16T17:16:13.894Z",
+        "endUtc": "2026-12-17T00:48:24.436Z",
         "hard": true,
         "missionType": "Assault",
         "node": "Koro (Kuva Fortress)",
         "tier": "Requiem"
       },
       {
-        "endUtc": "2026-12-16T17:55:45.413Z",
-        "hard": true,
-        "missionType": "Defense",
-        "node": "Nabuk (Kuva Fortress)",
-        "tier": "Requiem"
-      },
-      {
-        "endUtc": "2026-12-16T17:43:14.533Z",
-        "hard": true,
-        "missionType": "Sabotage",
-        "node": "Ishtar (Venus)",
-        "tier": "Lith"
-      },
-      {
-        "endUtc": "2026-12-16T17:58:40.452Z",
-        "hard": true,
-        "missionType": "Mobile Defense",
-        "node": "Tharsis (Mars)",
-        "tier": "Lith"
-      },
-      {
-        "endUtc": "2026-12-16T17:20:14.970Z",
-        "hard": true,
-        "missionType": "Extermination",
-        "node": "E Prime (Earth)",
-        "tier": "Lith"
-      },
-      {
-        "endUtc": "2026-12-16T17:31:02.398Z",
-        "hard": false,
-        "missionType": "Disruption",
-        "node": "Tamu (Kuva Fortress)",
-        "tier": "Requiem"
-      },
-      {
-        "endUtc": "2026-12-16T17:56:03.413Z",
-        "hard": false,
-        "missionType": "Extermination",
-        "node": "Dakata (Kuva Fortress)",
-        "tier": "Requiem"
-      },
-      {
-        "endUtc": "2026-12-16T18:08:43.037Z",
+        "endUtc": "2026-12-17T00:55:46.304Z",
         "hard": true,
         "missionType": "Defense",
         "node": "TauNode155",
         "tier": "Omnia"
       },
       {
-        "endUtc": "2026-12-16T16:50:03.353Z",
-        "hard": false,
-        "missionType": "Spy",
-        "node": "Orvin-Haarc (Venus)",
-        "tier": "Lith"
+        "endUtc": "2026-12-17T01:17:32.888Z",
+        "hard": true,
+        "missionType": "Survival",
+        "node": "Persto (Deimos)",
+        "tier": "Omnia"
       },
       {
-        "endUtc": "2026-12-16T16:50:03.356Z",
+        "endUtc": "2026-12-17T00:44:38.573Z",
         "hard": false,
-        "missionType": "Spy",
-        "node": "Brom Cluster (Neptune)",
-        "tier": "Neo"
-      },
-      {
-        "endUtc": "2026-12-16T16:50:03.358Z",
-        "hard": false,
-        "missionType": "Volatile",
-        "node": "Profit Margin (Pluto)",
-        "tier": "Axi"
-      },
-      {
-        "endUtc": "2026-12-16T16:50:03.360Z",
-        "hard": false,
-        "missionType": "Skirmish",
-        "node": "Nsu Grid (Veil)",
-        "tier": "Axi"
-      },
-      {
-        "endUtc": "2026-12-16T16:50:03.355Z",
-        "hard": false,
-        "missionType": "Skirmish",
-        "node": "Kasio's Rest (Saturn)",
+        "missionType": "Interception",
+        "node": "Callisto (Jupiter)",
         "tier": "Meso"
       },
       {
-        "endUtc": "2026-12-16T16:50:03.351Z",
+        "endUtc": "2026-12-17T01:07:05.161Z",
         "hard": false,
-        "missionType": "Skirmish",
-        "node": "Ogal Cluster (Earth)",
-        "tier": "Lith"
+        "missionType": "Sabotage",
+        "node": "Enceladus (Saturn)",
+        "tier": "Meso"
       },
       {
-        "endUtc": "2026-12-16T17:50:03.353Z",
+        "endUtc": "2026-12-17T01:09:31.408Z",
+        "hard": true,
+        "missionType": "Survival",
+        "node": "Selkie (Sedna)",
+        "tier": "Axi"
+      },
+      {
+        "endUtc": "2026-12-17T01:15:21.121Z",
+        "hard": true,
+        "missionType": "Mobile Defense",
+        "node": "Aten (Void)",
+        "tier": "Axi"
+      },
+      {
+        "endUtc": "2026-12-17T00:35:17.656Z",
+        "hard": false,
+        "missionType": "Sabotage",
+        "node": "Marduk (Void)",
+        "tier": "Axi"
+      },
+      {
+        "endUtc": "2026-12-17T00:42:24.733Z",
+        "hard": false,
+        "missionType": "Interception",
+        "node": "Xini (Eris)",
+        "tier": "Axi"
+      },
+      {
+        "endUtc": "2026-12-17T00:49:16.287Z",
+        "hard": false,
+        "missionType": "Defense",
+        "node": "TauNode155",
+        "tier": "Omnia"
+      },
+      {
+        "endUtc": "2026-12-17T01:13:09.741Z",
+        "hard": false,
+        "missionType": "Capture",
+        "node": "Abaddon (Europa)",
+        "tier": "Neo"
+      },
+      {
+        "endUtc": "2026-12-17T00:53:24.127Z",
+        "hard": false,
+        "missionType": "Sabotage",
+        "node": "Sao (Neptune)",
+        "tier": "Neo"
+      },
+      {
+        "endUtc": "2026-12-17T00:54:20.388Z",
+        "hard": false,
+        "missionType": "Spy",
+        "node": "Pago (Kuva Fortress)",
+        "tier": "Requiem"
+      },
+      {
+        "endUtc": "2026-12-17T00:58:58.513Z",
+        "hard": false,
+        "missionType": "Rescue",
+        "node": "Garus (Kuva Fortress)",
+        "tier": "Requiem"
+      },
+      {
+        "endUtc": "2026-12-17T01:22:25.865Z",
         "hard": false,
         "missionType": "Extermination",
-        "node": "Bifrost Echo (Venus)",
-        "tier": "Lith"
+        "node": "Dakata (Kuva Fortress)",
+        "tier": "Requiem"
       },
       {
-        "endUtc": "2026-12-16T17:50:03.355Z",
-        "hard": false,
-        "missionType": "Skirmish",
-        "node": "Nodo Gap (Saturn)",
-        "tier": "Meso"
-      },
-      {
-        "endUtc": "2026-12-16T17:50:03.356Z",
-        "hard": false,
-        "missionType": "Volatile",
-        "node": "Sovereign Grasp (Neptune)",
+        "endUtc": "2026-12-17T01:09:02.588Z",
+        "hard": true,
+        "missionType": "Defense",
+        "node": "Stephano (Uranus)",
         "tier": "Neo"
       },
       {
-        "endUtc": "2026-12-16T17:50:03.351Z",
+        "endUtc": "2026-12-17T01:25:38.768Z",
+        "hard": true,
+        "missionType": "Mobile Defense",
+        "node": "Morax (Europa)",
+        "tier": "Neo"
+      },
+      {
+        "endUtc": "2026-12-17T00:47:08.027Z",
+        "hard": true,
+        "missionType": "Extermination",
+        "node": "Pallas (Ceres)",
+        "tier": "Meso"
+      },
+      {
+        "endUtc": "2026-12-17T01:40:38.870Z",
+        "hard": true,
+        "missionType": "Mobile Defense",
+        "node": "Carme (Jupiter)",
+        "tier": "Meso"
+      },
+      {
+        "endUtc": "2026-12-17T00:50:03.356Z",
+        "hard": false,
+        "missionType": "Extermination",
+        "node": "Nu-gua Mines (Neptune)",
+        "tier": "Neo"
+      },
+      {
+        "endUtc": "2026-12-17T00:50:03.360Z",
+        "hard": false,
+        "missionType": "Extermination",
+        "node": "Calabash (Veil)",
+        "tier": "Axi"
+      },
+      {
+        "endUtc": "2026-12-17T00:50:03.351Z",
         "hard": false,
         "missionType": "Skirmish",
         "node": "Iota Temple (Earth)",
         "tier": "Lith"
       },
       {
-        "endUtc": "2026-12-16T17:50:03.358Z",
+        "endUtc": "2026-12-17T00:50:03.355Z",
         "hard": false,
-        "missionType": "Extermination",
-        "node": "Seven Sirens (Pluto)",
-        "tier": "Axi"
+        "missionType": "Skirmish",
+        "node": "Nodo Gap (Saturn)",
+        "tier": "Meso"
       },
       {
-        "endUtc": "2026-12-16T17:50:03.360Z",
+        "endUtc": "2026-12-17T00:50:03.353Z",
         "hard": false,
-        "missionType": "Volatile",
-        "node": "Numina (Veil)",
+        "missionType": "Extermination",
+        "node": "Bifrost Echo (Venus)",
+        "tier": "Lith"
+      },
+      {
+        "endUtc": "2026-12-17T00:50:03.358Z",
+        "hard": false,
+        "missionType": "Survival",
+        "node": "Fenton's Field (Pluto)",
         "tier": "Axi"
       }
     ],
-    "steelPathCount": 12
+    "steelPathCount": 11
   },
   "invasions": {
-    "count": 5,
+    "count": 8,
     "list": [
       {
         "attacker": "Corpus",
-        "completion": 74.7,
+        "completion": 83.8,
         "defenderFaction": "Grineer",
         "desc": "Corpus Siege",
         "node": "Bode (Ceres)"
       },
       {
         "attacker": "Grineer",
-        "completion": 39.6,
+        "completion": 35.4,
         "defenderFaction": "Corpus",
         "desc": "Grineer Offensive",
         "node": "Cerberus (Pluto)"
       },
       {
-        "attacker": "Infested",
-        "completion": 7.4,
-        "defenderFaction": "Corpus",
-        "desc": "Phorid Manifestation",
-        "node": "Themisto (Jupiter)"
-      },
-      {
-        "attacker": "Infested",
-        "completion": 7.6,
-        "defenderFaction": "Corpus",
-        "desc": "Phorid Manifestation",
-        "node": "Psamathe (Neptune)"
-      },
-      {
         "attacker": "Corpus",
-        "completion": 65.7,
+        "completion": 77.0,
         "defenderFaction": "Grineer",
         "desc": "Corpus Siege",
         "node": "Naga (Sedna)"
+      },
+      {
+        "attacker": "Infested",
+        "completion": 42.1,
+        "defenderFaction": "Corpus",
+        "desc": "Infested Outbreak",
+        "node": "Unda (Venus)"
+      },
+      {
+        "attacker": "Infested",
+        "completion": 91.3,
+        "defenderFaction": "Corpus",
+        "desc": "Phorid Manifestation",
+        "node": "Fossa (Venus)"
+      },
+      {
+        "attacker": "Infested",
+        "completion": 75.9,
+        "defenderFaction": "Corpus",
+        "desc": "Infested Outbreak",
+        "node": "Laomedeia (Neptune)"
+      },
+      {
+        "attacker": "Infested",
+        "completion": 99.7,
+        "defenderFaction": "Corpus",
+        "desc": "Infested Outbreak",
+        "node": "Sao (Neptune)"
+      },
+      {
+        "attacker": "Infested",
+        "completion": 97.8,
+        "defenderFaction": "Corpus",
+        "desc": "Phorid Manifestation",
+        "node": "Psamathe (Neptune)"
       }
     ]
   },
   "market": {
     "items": [
       {
-        "avgTop5": 39.8,
-        "buyOrders": 4,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": -5,
-        "change7dPct": -11,
+        "alert": "spike",
+        "avgTop5": 48.0,
+        "buyOrders": 5,
+        "change24h": 10,
+        "change24hPct": 25,
+        "change7d": 5,
+        "change7dPct": 11,
         "ducats": 170,
-        "ducatsPerPlat": 4.25,
+        "ducatsPerPlat": 3.4,
         "high5BuyPlat": [
+          31,
+          31,
           30,
-          30,
-          30,
+          20,
           20
         ],
         "low5SellPlat": [
-          39,
-          40,
-          40,
-          40,
-          40
+          45,
+          45,
+          50,
+          50,
+          50
         ],
-        "maxBuyPlat": 30,
-        "median": 40,
-        "minSellPlat": 39,
+        "maxBuyPlat": 31,
+        "median": 50,
+        "minSellPlat": 45,
         "nom": "Ash Prime Set",
         "rang": null,
-        "sellOrders": 52,
+        "sellOrders": 41,
         "slug": "ash_prime_set",
         "spark": [
-          55,
           55,
           59,
           55,
@@ -429,42 +416,41 @@
           45,
           42,
           40,
-          40
+          40,
+          50
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "avgTop5": 69.2,
-        "buyOrders": 5,
-        "change24h": 4,
-        "change24hPct": 6,
-        "change7d": -1,
-        "change7dPct": -1,
+        "avgTop5": 68.6,
+        "buyOrders": 4,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 205,
         "ducatsPerPlat": 2.97,
         "high5BuyPlat": [
-          47,
-          47,
-          47,
-          47,
-          40
+          51,
+          51,
+          51,
+          35
         ],
         "low5SellPlat": [
+          65,
           69,
           69,
-          69,
-          69,
+          70,
           70
         ],
-        "maxBuyPlat": 47,
+        "maxBuyPlat": 51,
         "median": 69,
-        "minSellPlat": 69,
+        "minSellPlat": 65,
         "nom": "Atlas Prime Set",
         "rang": null,
-        "sellOrders": 50,
+        "sellOrders": 43,
         "slug": "atlas_prime_set",
         "spark": [
-          69,
           70,
           67,
           70,
@@ -477,42 +463,42 @@
           70,
           65,
           65,
+          69,
           69
         ],
-        "trend": "up"
+        "trend": "flat"
       },
       {
-        "avgTop5": 64.2,
-        "buyOrders": 7,
-        "change24h": -1,
-        "change24hPct": -2,
-        "change7d": -1,
-        "change7dPct": -2,
+        "avgTop5": 66.8,
+        "buyOrders": 5,
+        "change24h": 1,
+        "change24hPct": 2,
+        "change7d": 2,
+        "change7dPct": 3,
         "ducats": 225,
-        "ducatsPerPlat": 3.52,
+        "ducatsPerPlat": 3.46,
         "high5BuyPlat": [
-          55,
-          55,
+          50,
+          46,
+          46,
           45,
-          40,
-          40
+          30
         ],
         "low5SellPlat": [
-          64,
-          64,
-          64,
-          64,
-          65
+          65,
+          65,
+          65,
+          69,
+          70
         ],
-        "maxBuyPlat": 55,
-        "median": 64,
-        "minSellPlat": 64,
+        "maxBuyPlat": 50,
+        "median": 65,
+        "minSellPlat": 65,
         "nom": "Banshee Prime Set",
         "rang": null,
-        "sellOrders": 74,
+        "sellOrders": 44,
         "slug": "banshee_prime_set",
         "spark": [
-          65,
           64,
           65,
           65,
@@ -525,13 +511,14 @@
           64,
           64,
           65,
-          64
+          64,
+          65
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 49.6,
-        "buyOrders": 6,
+        "avgTop5": 50.0,
+        "buyOrders": 3,
         "change24h": 0,
         "change24hPct": 0,
         "change7d": 0,
@@ -539,28 +526,25 @@
         "ducats": 225,
         "ducatsPerPlat": 4.5,
         "high5BuyPlat": [
-          37,
           35,
-          35,
-          35,
-          35
+          31,
+          30
         ],
         "low5SellPlat": [
-          49,
-          49,
+          50,
+          50,
           50,
           50,
           50
         ],
-        "maxBuyPlat": 37,
+        "maxBuyPlat": 35,
         "median": 50,
-        "minSellPlat": 49,
+        "minSellPlat": 50,
         "nom": "Baruuk Prime Set",
         "rang": null,
-        "sellOrders": 63,
+        "sellOrders": 42,
         "slug": "baruuk_prime_set",
         "spark": [
-          50,
           50,
           50,
           50,
@@ -573,42 +557,42 @@
           50,
           50,
           50,
+          50,
           50
         ],
         "trend": "flat"
       },
       {
-        "avgTop5": 81.2,
-        "buyOrders": 9,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": 2,
-        "change7dPct": 2,
+        "avgTop5": 81.6,
+        "buyOrders": 5,
+        "change24h": -2,
+        "change24hPct": -2,
+        "change7d": -3,
+        "change7dPct": -4,
         "ducats": 205,
-        "ducatsPerPlat": 2.5,
+        "ducatsPerPlat": 2.56,
         "high5BuyPlat": [
           65,
-          65,
-          60,
-          50,
-          50
+          62,
+          61,
+          51,
+          51
         ],
         "low5SellPlat": [
-          76,
+          79,
+          79,
           80,
-          82,
-          83,
+          85,
           85
         ],
         "maxBuyPlat": 65,
-        "median": 82,
-        "minSellPlat": 76,
+        "median": 80,
+        "minSellPlat": 79,
         "nom": "Chroma Prime Set",
         "rang": null,
-        "sellOrders": 39,
+        "sellOrders": 36,
         "slug": "chroma_prime_set",
         "spark": [
-          85,
           80,
           79,
           80,
@@ -621,42 +605,40 @@
           80,
           84,
           82,
-          82
+          82,
+          80
         ],
-        "trend": "flat"
+        "trend": "down"
       },
       {
-        "avgTop5": 39.8,
-        "buyOrders": 5,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": -5,
-        "change7dPct": -11,
+        "avgTop5": 45.0,
+        "buyOrders": 3,
+        "change24h": 5,
+        "change24hPct": 12,
+        "change7d": 6,
+        "change7dPct": 15,
         "ducats": 175,
-        "ducatsPerPlat": 4.38,
+        "ducatsPerPlat": 3.89,
         "high5BuyPlat": [
-          30,
+          31,
           26,
-          25,
-          20,
           20
         ],
         "low5SellPlat": [
-          39,
-          40,
-          40,
-          40,
-          40
+          44,
+          45,
+          45,
+          45,
+          46
         ],
-        "maxBuyPlat": 30,
-        "median": 40,
-        "minSellPlat": 39,
+        "maxBuyPlat": 31,
+        "median": 45,
+        "minSellPlat": 44,
         "nom": "Ember Prime Set",
         "rang": null,
-        "sellOrders": 67,
+        "sellOrders": 44,
         "slug": "ember_prime_set",
         "spark": [
-          50,
           50,
           54,
           50,
@@ -669,42 +651,42 @@
           40,
           40,
           40,
-          40
+          40,
+          45
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "avgTop5": 63.8,
-        "buyOrders": 9,
-        "change24h": 5,
-        "change24hPct": 8,
+        "avgTop5": 64.8,
+        "buyOrders": 10,
+        "change24h": 0,
+        "change24hPct": 0,
         "change7d": 5,
         "change7dPct": 8,
         "ducats": 205,
         "ducatsPerPlat": 3.15,
         "high5BuyPlat": [
-          42,
-          42,
-          42,
-          42,
-          42
+          46,
+          46,
+          46,
+          46,
+          46
         ],
         "low5SellPlat": [
-          60,
           64,
+          65,
           65,
           65,
           65
         ],
-        "maxBuyPlat": 42,
+        "maxBuyPlat": 46,
         "median": 65,
-        "minSellPlat": 60,
+        "minSellPlat": 64,
         "nom": "Equinox Prime Set",
         "rang": null,
-        "sellOrders": 58,
+        "sellOrders": 43,
         "slug": "equinox_prime_set",
         "spark": [
-          62,
           60,
           60,
           60,
@@ -717,42 +699,43 @@
           63,
           65,
           60,
+          65,
           65
         ],
-        "trend": "up"
+        "trend": "flat"
       },
       {
-        "avgTop5": 55.0,
-        "buyOrders": 14,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": -5,
-        "change7dPct": -8,
+        "alert": "spike",
+        "avgTop5": 66.0,
+        "buyOrders": 8,
+        "change24h": 15,
+        "change24hPct": 27,
+        "change7d": 12,
+        "change7dPct": 21,
         "ducats": 175,
-        "ducatsPerPlat": 3.18,
+        "ducatsPerPlat": 2.5,
         "high5BuyPlat": [
-          40,
-          40,
-          40,
-          40,
-          40
+          50,
+          50,
+          47,
+          37,
+          30
         ],
         "low5SellPlat": [
-          55,
-          55,
-          55,
-          55,
-          55
+          60,
+          60,
+          70,
+          70,
+          70
         ],
-        "maxBuyPlat": 40,
-        "median": 55,
-        "minSellPlat": 55,
+        "maxBuyPlat": 50,
+        "median": 70,
+        "minSellPlat": 60,
         "nom": "Frost Prime Set",
         "rang": null,
-        "sellOrders": 37,
+        "sellOrders": 22,
         "slug": "frost_prime_set",
         "spark": [
-          70,
           70,
           75,
           74,
@@ -765,41 +748,42 @@
           60,
           55,
           55,
-          55
+          55,
+          70
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "avgTop5": 62.8,
-        "buyOrders": 4,
-        "change24h": 4,
-        "change24hPct": 7,
-        "change7d": 4,
-        "change7dPct": 7,
+        "avgTop5": 66.8,
+        "buyOrders": 5,
+        "change24h": 1,
+        "change24hPct": 2,
+        "change7d": 5,
+        "change7dPct": 8,
         "ducats": 205,
-        "ducatsPerPlat": 3.2,
+        "ducatsPerPlat": 3.15,
         "high5BuyPlat": [
-          45,
-          40,
+          50,
+          37,
+          37,
           30,
-          26
+          30
         ],
         "low5SellPlat": [
-          60,
-          60,
-          64,
           65,
-          65
+          65,
+          65,
+          69,
+          70
         ],
-        "maxBuyPlat": 45,
-        "median": 64,
-        "minSellPlat": 60,
+        "maxBuyPlat": 50,
+        "median": 65,
+        "minSellPlat": 65,
         "nom": "Gara Prime Set",
         "rang": null,
-        "sellOrders": 66,
+        "sellOrders": 47,
         "slug": "gara_prime_set",
         "spark": [
-          67,
           65,
           65,
           65,
@@ -812,42 +796,42 @@
           63,
           65,
           60,
-          64
+          64,
+          65
         ],
         "trend": "up"
       },
       {
-        "avgTop5": 70.8,
-        "buyOrders": 7,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": -10,
-        "change7dPct": -12,
+        "avgTop5": 74.8,
+        "buyOrders": 8,
+        "change24h": 5,
+        "change24hPct": 7,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 225,
-        "ducatsPerPlat": 3.21,
+        "ducatsPerPlat": 3.0,
         "high5BuyPlat": [
-          56,
           55,
-          50,
+          55,
+          54,
           50,
           45
         ],
         "low5SellPlat": [
-          69,
           70,
           70,
-          71,
-          74
+          75,
+          79,
+          80
         ],
-        "maxBuyPlat": 56,
-        "median": 70,
-        "minSellPlat": 69,
+        "maxBuyPlat": 55,
+        "median": 75,
+        "minSellPlat": 70,
         "nom": "Garuda Prime Set",
         "rang": null,
-        "sellOrders": 43,
+        "sellOrders": 22,
         "slug": "garuda_prime_set",
         "spark": [
-          75,
           75,
           80,
           79,
@@ -860,42 +844,42 @@
           80,
           70,
           70,
-          70
+          70,
+          75
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "avgTop5": 49.4,
-        "buyOrders": 7,
-        "change24h": 2,
-        "change24hPct": 4,
-        "change7d": 1,
-        "change7dPct": 2,
+        "avgTop5": 46.8,
+        "buyOrders": 8,
+        "change24h": -3,
+        "change24hPct": -6,
+        "change7d": -3,
+        "change7dPct": -6,
         "ducats": 185,
-        "ducatsPerPlat": 3.7,
+        "ducatsPerPlat": 3.94,
         "high5BuyPlat": [
-          35,
-          35,
-          35,
-          32,
-          30
+          30,
+          30,
+          30,
+          30,
+          27
         ],
         "low5SellPlat": [
+          45,
+          45,
           47,
-          50,
-          50,
-          50,
-          50
+          48,
+          49
         ],
-        "maxBuyPlat": 35,
-        "median": 50,
-        "minSellPlat": 47,
+        "maxBuyPlat": 30,
+        "median": 47,
+        "minSellPlat": 45,
         "nom": "Gauss Prime Set",
         "rang": null,
-        "sellOrders": 89,
+        "sellOrders": 81,
         "slug": "gauss_prime_set",
         "spark": [
-          47,
           47,
           50,
           47,
@@ -908,42 +892,42 @@
           50,
           48,
           48,
-          50
+          50,
+          47
         ],
-        "trend": "up"
+        "trend": "down"
       },
       {
-        "avgTop5": 56.6,
-        "buyOrders": 5,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": -5,
-        "change7dPct": -8,
+        "avgTop5": 60.0,
+        "buyOrders": 7,
+        "change24h": 5,
+        "change24hPct": 9,
+        "change7d": 5,
+        "change7dPct": 9,
         "ducats": 225,
-        "ducatsPerPlat": 4.09,
+        "ducatsPerPlat": 3.75,
         "high5BuyPlat": [
-          42,
-          40,
-          30,
-          26,
-          20
+          46,
+          46,
+          45,
+          43,
+          41
         ],
         "low5SellPlat": [
-          55,
-          55,
-          55,
-          59,
-          59
+          60,
+          60,
+          60,
+          60,
+          60
         ],
-        "maxBuyPlat": 42,
-        "median": 55,
-        "minSellPlat": 55,
+        "maxBuyPlat": 46,
+        "median": 60,
+        "minSellPlat": 60,
         "nom": "Grendel Prime Set",
         "rang": null,
-        "sellOrders": 59,
+        "sellOrders": 45,
         "slug": "grendel_prime_set",
         "spark": [
-          59,
           58,
           60,
           65,
@@ -956,42 +940,42 @@
           60,
           59,
           55,
-          55
+          55,
+          60
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "avgTop5": 58.2,
-        "buyOrders": 5,
-        "change24h": -1,
-        "change24hPct": -2,
-        "change7d": -5,
-        "change7dPct": -8,
+        "avgTop5": 59.4,
+        "buyOrders": 7,
+        "change24h": 1,
+        "change24hPct": 2,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 205,
-        "ducatsPerPlat": 3.47,
+        "ducatsPerPlat": 3.42,
         "high5BuyPlat": [
           40,
           40,
           40,
-          40,
-          40
+          32,
+          30
         ],
         "low5SellPlat": [
-          55,
           57,
           59,
           60,
-          60
+          60,
+          61
         ],
         "maxBuyPlat": 40,
-        "median": 59,
-        "minSellPlat": 55,
+        "median": 60,
+        "minSellPlat": 57,
         "nom": "Harrow Prime Set",
         "rang": null,
-        "sellOrders": 57,
+        "sellOrders": 43,
         "slug": "harrow_prime_set",
         "spark": [
-          60,
           60,
           65,
           65,
@@ -1004,42 +988,42 @@
           60,
           60,
           60,
-          59
+          59,
+          60
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 56.0,
-        "buyOrders": 6,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": -15,
-        "change7dPct": -21,
+        "avgTop5": 60.0,
+        "buyOrders": 5,
+        "change24h": 5,
+        "change24hPct": 9,
+        "change7d": -9,
+        "change7dPct": -13,
         "ducats": 205,
-        "ducatsPerPlat": 3.73,
+        "ducatsPerPlat": 3.42,
         "high5BuyPlat": [
           45,
+          43,
           42,
-          40,
           35,
           35
         ],
         "low5SellPlat": [
-          54,
-          55,
-          55,
-          57,
-          59
+          60,
+          60,
+          60,
+          60,
+          60
         ],
         "maxBuyPlat": 45,
-        "median": 55,
-        "minSellPlat": 54,
+        "median": 60,
+        "minSellPlat": 60,
         "nom": "Hydroid Prime Set",
         "rang": null,
-        "sellOrders": 52,
+        "sellOrders": 45,
         "slug": "hydroid_prime_set",
         "spark": [
-          70,
           69,
           70,
           63,
@@ -1052,42 +1036,42 @@
           65,
           59,
           55,
-          55
+          55,
+          60
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "avgTop5": 65.0,
-        "buyOrders": 9,
-        "change24h": 1,
-        "change24hPct": 2,
-        "change7d": -2,
-        "change7dPct": -3,
+        "avgTop5": 67.8,
+        "buyOrders": 7,
+        "change24h": 4,
+        "change24hPct": 6,
+        "change7d": 4,
+        "change7dPct": 6,
         "ducats": 205,
-        "ducatsPerPlat": 3.15,
+        "ducatsPerPlat": 2.97,
         "high5BuyPlat": [
           50,
           50,
           50,
-          50,
-          50
+          45,
+          43
         ],
         "low5SellPlat": [
-          64,
           65,
           65,
-          65,
-          66
+          69,
+          70,
+          70
         ],
         "maxBuyPlat": 50,
-        "median": 65,
-        "minSellPlat": 64,
+        "median": 69,
+        "minSellPlat": 65,
         "nom": "Inaros Prime Set",
         "rang": null,
-        "sellOrders": 40,
+        "sellOrders": 37,
         "slug": "inaros_prime_set",
         "spark": [
-          65,
           67,
           60,
           65,
@@ -1100,42 +1084,39 @@
           65,
           60,
           64,
-          65
+          65,
+          69
         ],
         "trend": "up"
       },
       {
-        "avgTop5": 70.0,
-        "buyOrders": 13,
-        "change24h": 1,
-        "change24hPct": 1,
-        "change7d": -5,
-        "change7dPct": -7,
+        "avgTop5": 69.8,
+        "buyOrders": 2,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": -2,
+        "change7dPct": -3,
         "ducats": 225,
         "ducatsPerPlat": 3.21,
         "high5BuyPlat": [
-          59,
-          59,
-          59,
-          56,
-          55
+          61,
+          30
         ],
         "low5SellPlat": [
-          70,
+          69,
           70,
           70,
           70,
           70
         ],
-        "maxBuyPlat": 59,
+        "maxBuyPlat": 61,
         "median": 70,
-        "minSellPlat": 70,
+        "minSellPlat": 69,
         "nom": "Khora Prime Set",
         "rang": null,
-        "sellOrders": 58,
+        "sellOrders": 51,
         "slug": "khora_prime_set",
         "spark": [
-          75,
           70,
           75,
           73,
@@ -1148,42 +1129,41 @@
           70,
           70,
           69,
+          70,
           70
         ],
-        "trend": "up"
+        "trend": "flat"
       },
       {
-        "avgTop5": 92.6,
-        "buyOrders": 8,
-        "change24h": 3,
-        "change24hPct": 3,
-        "change7d": 3,
-        "change7dPct": 3,
+        "avgTop5": 89.6,
+        "buyOrders": 4,
+        "change24h": -3,
+        "change24hPct": -3,
+        "change7d": 1,
+        "change7dPct": 1,
         "ducats": 260,
-        "ducatsPerPlat": 2.8,
+        "ducatsPerPlat": 2.89,
         "high5BuyPlat": [
-          73,
           70,
-          70,
-          65,
-          61
+          60,
+          55,
+          52
         ],
         "low5SellPlat": [
+          89,
+          89,
           90,
           90,
-          93,
-          95,
-          95
+          90
         ],
-        "maxBuyPlat": 73,
-        "median": 93,
-        "minSellPlat": 90,
+        "maxBuyPlat": 70,
+        "median": 90,
+        "minSellPlat": 89,
         "nom": "Limbo Prime Set",
         "rang": null,
-        "sellOrders": 30,
+        "sellOrders": 28,
         "slug": "limbo_prime_set",
         "spark": [
-          95,
           90,
           99,
           98,
@@ -1196,42 +1176,42 @@
           90,
           94,
           90,
-          93
+          93,
+          90
         ],
-        "trend": "up"
+        "trend": "down"
       },
       {
-        "avgTop5": 67.2,
-        "buyOrders": 7,
-        "change24h": 5,
-        "change24hPct": 8,
-        "change7d": -8,
-        "change7dPct": -10,
+        "avgTop5": 76.4,
+        "buyOrders": 15,
+        "change24h": 4,
+        "change24hPct": 6,
+        "change7d": 14,
+        "change7dPct": 24,
         "ducats": 175,
-        "ducatsPerPlat": 2.54,
+        "ducatsPerPlat": 2.4,
         "high5BuyPlat": [
           55,
           55,
-          50,
-          35,
-          30
+          55,
+          55,
+          55
         ],
         "low5SellPlat": [
-          64,
-          65,
-          69,
-          69,
-          69
+          70,
+          70,
+          73,
+          79,
+          90
         ],
         "maxBuyPlat": 55,
-        "median": 69,
-        "minSellPlat": 64,
+        "median": 73,
+        "minSellPlat": 70,
         "nom": "Loki Prime Set",
         "rang": null,
-        "sellOrders": 29,
+        "sellOrders": 11,
         "slug": "loki_prime_set",
         "spark": [
-          89,
           80,
           80,
           90,
@@ -1244,42 +1224,42 @@
           79,
           57,
           64,
-          69
+          69,
+          73
         ],
         "trend": "up"
       },
       {
-        "avgTop5": 46.6,
-        "buyOrders": 6,
-        "change24h": -2,
-        "change24hPct": -4,
-        "change7d": -12,
-        "change7dPct": -20,
+        "avgTop5": 49.4,
+        "buyOrders": 8,
+        "change24h": 1,
+        "change24hPct": 2,
+        "change7d": -1,
+        "change7dPct": -2,
         "ducats": 175,
-        "ducatsPerPlat": 3.65,
+        "ducatsPerPlat": 3.57,
         "high5BuyPlat": [
-          40,
-          30,
-          30,
-          30,
-          30
+          31,
+          31,
+          31,
+          31,
+          31
         ],
         "low5SellPlat": [
-          44,
-          45,
-          48,
-          48,
-          48
+          49,
+          49,
+          49,
+          50,
+          50
         ],
-        "maxBuyPlat": 40,
-        "median": 48,
-        "minSellPlat": 44,
+        "maxBuyPlat": 31,
+        "median": 49,
+        "minSellPlat": 49,
         "nom": "Mag Prime Set",
         "rang": null,
-        "sellOrders": 50,
+        "sellOrders": 32,
         "slug": "mag_prime_set",
         "spark": [
-          64,
           65,
           65,
           64,
@@ -1292,42 +1272,42 @@
           50,
           49,
           50,
-          48
+          48,
+          49
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 40.0,
-        "buyOrders": 8,
-        "change24h": 1,
-        "change24hPct": 3,
-        "change7d": 0,
-        "change7dPct": 0,
+        "avgTop5": 43.6,
+        "buyOrders": 6,
+        "change24h": 5,
+        "change24hPct": 12,
+        "change7d": 5,
+        "change7dPct": 12,
         "ducats": 260,
-        "ducatsPerPlat": 6.5,
+        "ducatsPerPlat": 5.78,
         "high5BuyPlat": [
           30,
           30,
-          29,
-          27,
-          25
+          30,
+          30,
+          29
         ],
         "low5SellPlat": [
           40,
-          40,
-          40,
-          40,
-          40
+          43,
+          45,
+          45,
+          45
         ],
         "maxBuyPlat": 30,
-        "median": 40,
+        "median": 45,
         "minSellPlat": 40,
         "nom": "Mesa Prime Set",
         "rang": null,
-        "sellOrders": 75,
+        "sellOrders": 63,
         "slug": "mesa_prime_set",
         "spark": [
-          50,
           50,
           50,
           52,
@@ -1340,42 +1320,41 @@
           40,
           40,
           39,
-          40
+          40,
+          45
         ],
         "trend": "up"
       },
       {
-        "avgTop5": 54.2,
-        "buyOrders": 5,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": 0,
-        "change7dPct": 0,
+        "avgTop5": 57.0,
+        "buyOrders": 4,
+        "change24h": 5,
+        "change24hPct": 9,
+        "change7d": 5,
+        "change7dPct": 9,
         "ducats": 175,
-        "ducatsPerPlat": 3.18,
+        "ducatsPerPlat": 2.92,
         "high5BuyPlat": [
+          41,
           40,
-          40,
-          30,
-          25,
-          15
+          35,
+          30
         ],
         "low5SellPlat": [
           50,
           55,
-          55,
-          55,
-          56
+          60,
+          60,
+          60
         ],
-        "maxBuyPlat": 40,
-        "median": 55,
+        "maxBuyPlat": 41,
+        "median": 60,
         "minSellPlat": 50,
         "nom": "Mirage Prime Set",
         "rang": null,
-        "sellOrders": 96,
+        "sellOrders": 68,
         "slug": "mirage_prime_set",
         "spark": [
-          55,
           55,
           55,
           59,
@@ -1388,42 +1367,42 @@
           55,
           55,
           55,
-          55
+          55,
+          60
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "avgTop5": 90.0,
-        "buyOrders": 21,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": -4,
-        "change7dPct": -4,
+        "avgTop5": 93.0,
+        "buyOrders": 8,
+        "change24h": 5,
+        "change24hPct": 6,
+        "change7d": 5,
+        "change7dPct": 6,
         "ducats": 225,
-        "ducatsPerPlat": 2.5,
+        "ducatsPerPlat": 2.37,
         "high5BuyPlat": [
-          80,
-          80,
-          76,
-          75,
-          75
+          70,
+          70,
+          70,
+          65,
+          60
         ],
         "low5SellPlat": [
           90,
           90,
-          90,
-          90,
-          90
+          95,
+          95,
+          95
         ],
-        "maxBuyPlat": 80,
-        "median": 90,
+        "maxBuyPlat": 70,
+        "median": 95,
         "minSellPlat": 90,
         "nom": "Nekros Prime Set",
         "rang": null,
-        "sellOrders": 36,
+        "sellOrders": 19,
         "slug": "nekros_prime_set",
         "spark": [
-          90,
           89,
           88,
           90,
@@ -1436,39 +1415,41 @@
           95,
           89,
           90,
-          90
+          90,
+          95
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "avgTop5": 69.6,
-        "buyOrders": 2,
-        "change24h": 1,
-        "change24hPct": 1,
-        "change7d": -5,
-        "change7dPct": -7,
+        "avgTop5": 69.0,
+        "buyOrders": 4,
+        "change24h": -1,
+        "change24hPct": -1,
+        "change7d": -1,
+        "change7dPct": -1,
         "ducats": 260,
-        "ducatsPerPlat": 3.71,
+        "ducatsPerPlat": 3.77,
         "high5BuyPlat": [
-          46,
-          40
+          47,
+          42,
+          40,
+          30
         ],
         "low5SellPlat": [
+          68,
           69,
           69,
-          70,
-          70,
+          69,
           70
         ],
-        "maxBuyPlat": 46,
-        "median": 70,
-        "minSellPlat": 69,
+        "maxBuyPlat": 47,
+        "median": 69,
+        "minSellPlat": 68,
         "nom": "Nezha Prime Set",
         "rang": null,
-        "sellOrders": 45,
+        "sellOrders": 30,
         "slug": "nezha_prime_set",
         "spark": [
-          70,
           75,
           70,
           70,
@@ -1481,13 +1462,14 @@
           75,
           69,
           69,
-          70
+          70,
+          69
         ],
-        "trend": "up"
+        "trend": "down"
       },
       {
-        "avgTop5": 49.8,
-        "buyOrders": 12,
+        "avgTop5": 49.4,
+        "buyOrders": 6,
         "change24h": 0,
         "change24hPct": 0,
         "change7d": 0,
@@ -1495,29 +1477,28 @@
         "ducats": 225,
         "ducatsPerPlat": 4.5,
         "high5BuyPlat": [
-          40,
-          37,
+          45,
+          41,
           36,
           35,
-          35
+          31
         ],
         "low5SellPlat": [
-          49,
+          45,
+          48,
           50,
           50,
-          50,
-          50
+          54
         ],
-        "maxBuyPlat": 40,
+        "maxBuyPlat": 45,
         "median": 50,
-        "minSellPlat": 49,
+        "minSellPlat": 45,
         "nom": "Nidus Prime Set",
         "rang": null,
-        "sellOrders": 83,
+        "sellOrders": 46,
         "slug": "nidus_prime_set",
         "spark": [
           50,
-          50,
           49,
           50,
           50,
@@ -1527,6 +1508,7 @@
           55,
           50,
           55,
+          50,
           50,
           50,
           50
@@ -1534,37 +1516,37 @@
         "trend": "flat"
       },
       {
-        "avgTop5": 43.6,
-        "buyOrders": 6,
-        "change24h": 1,
-        "change24hPct": 2,
-        "change7d": -5,
-        "change7dPct": -10,
+        "alert": "spike",
+        "avgTop5": 52.8,
+        "buyOrders": 5,
+        "change24h": 10,
+        "change24hPct": 23,
+        "change7d": 14,
+        "change7dPct": 35,
         "ducats": 175,
-        "ducatsPerPlat": 3.98,
+        "ducatsPerPlat": 3.24,
         "high5BuyPlat": [
           35,
+          35,
           30,
-          30,
-          30,
+          21,
           20
         ],
         "low5SellPlat": [
-          40,
-          44,
-          44,
-          45,
-          45
+          50,
+          50,
+          54,
+          55,
+          55
         ],
         "maxBuyPlat": 35,
-        "median": 44,
-        "minSellPlat": 40,
+        "median": 54,
+        "minSellPlat": 50,
         "nom": "Nova Prime Set",
         "rang": null,
-        "sellOrders": 67,
+        "sellOrders": 40,
         "slug": "nova_prime_set",
         "spark": [
-          65,
           64,
           65,
           65,
@@ -1577,44 +1559,44 @@
           50,
           44,
           43,
-          44
+          44,
+          54
         ],
         "trend": "up"
       },
       {
-        "avgTop5": 39.6,
+        "avgTop5": 40.0,
         "buyOrders": 4,
-        "change24h": 5,
-        "change24hPct": 14,
-        "change7d": -5,
-        "change7dPct": -11,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 225,
         "ducatsPerPlat": 5.62,
         "high5BuyPlat": [
-          30,
+          26,
           25,
-          20,
-          15
+          21,
+          20
         ],
         "low5SellPlat": [
-          38,
+          40,
           40,
           40,
           40,
           40
         ],
-        "maxBuyPlat": 30,
+        "maxBuyPlat": 26,
         "median": 40,
-        "minSellPlat": 38,
+        "minSellPlat": 40,
         "nom": "Nyx Prime Set",
         "rang": null,
-        "sellOrders": 49,
+        "sellOrders": 51,
         "slug": "nyx_prime_set",
         "spark": [
           55,
           55,
           55,
-          55,
           54,
           54,
           45,
@@ -1624,42 +1606,42 @@
           40,
           35,
           35,
+          40,
           40
         ],
-        "trend": "up"
+        "trend": "flat"
       },
       {
-        "avgTop5": 86.2,
-        "buyOrders": 7,
-        "change24h": -3,
-        "change24hPct": -3,
-        "change7d": -4,
-        "change7dPct": -4,
+        "avgTop5": 83.8,
+        "buyOrders": 6,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": 1,
+        "change7dPct": 1,
         "ducats": 225,
         "ducatsPerPlat": 2.65,
         "high5BuyPlat": [
+          68,
+          67,
           65,
-          65,
-          65,
-          65,
-          65
+          60,
+          52
         ],
         "low5SellPlat": [
+          80,
+          84,
           85,
           85,
-          85,
-          87,
-          89
+          85
         ],
-        "maxBuyPlat": 65,
+        "maxBuyPlat": 68,
         "median": 85,
-        "minSellPlat": 85,
+        "minSellPlat": 80,
         "nom": "Oberon Prime Set",
         "rang": null,
-        "sellOrders": 32,
+        "sellOrders": 25,
         "slug": "oberon_prime_set",
         "spark": [
-          85,
           84,
           85,
           85,
@@ -1672,42 +1654,42 @@
           85,
           84,
           88,
+          85,
           85
         ],
-        "trend": "down"
+        "trend": "flat"
       },
       {
-        "avgTop5": 78.6,
-        "buyOrders": 7,
-        "change24h": 4,
-        "change24hPct": 5,
-        "change7d": -1,
-        "change7dPct": -1,
+        "avgTop5": 79.6,
+        "buyOrders": 8,
+        "change24h": 1,
+        "change24hPct": 1,
+        "change7d": 5,
+        "change7dPct": 7,
         "ducats": 175,
-        "ducatsPerPlat": 2.22,
+        "ducatsPerPlat": 2.19,
         "high5BuyPlat": [
-          57,
-          57,
-          57,
-          51,
-          45
+          65,
+          65,
+          63,
+          60,
+          50
         ],
         "low5SellPlat": [
-          76,
           78,
-          79,
+          80,
+          80,
           80,
           80
         ],
-        "maxBuyPlat": 57,
-        "median": 79,
-        "minSellPlat": 76,
+        "maxBuyPlat": 65,
+        "median": 80,
+        "minSellPlat": 78,
         "nom": "Octavia Prime Set",
         "rang": null,
-        "sellOrders": 40,
+        "sellOrders": 22,
         "slug": "octavia_prime_set",
         "spark": [
-          79,
           80,
           76,
           80,
@@ -1720,43 +1702,40 @@
           80,
           75,
           75,
-          79
+          79,
+          80
         ],
         "trend": "up"
       },
       {
-        "alert": "spike",
-        "avgTop5": 29.0,
-        "buyOrders": 5,
-        "change24h": 5,
-        "change24hPct": 20,
-        "change7d": 0,
-        "change7dPct": 0,
+        "avgTop5": 32.8,
+        "buyOrders": 3,
+        "change24h": 4,
+        "change24hPct": 13,
+        "change7d": 4,
+        "change7dPct": 13,
         "ducats": 260,
-        "ducatsPerPlat": 8.67,
+        "ducatsPerPlat": 7.65,
         "high5BuyPlat": [
           25,
-          25,
           20,
-          18,
-          15
+          20
         ],
         "low5SellPlat": [
-          25,
           30,
           30,
-          30,
-          30
+          34,
+          35,
+          35
         ],
         "maxBuyPlat": 25,
-        "median": 30,
-        "minSellPlat": 25,
+        "median": 34,
+        "minSellPlat": 30,
         "nom": "Protea Prime Set",
         "rang": null,
-        "sellOrders": 99,
+        "sellOrders": 61,
         "slug": "protea_prime_set",
         "spark": [
-          30,
           29,
           30,
           30,
@@ -1769,42 +1748,41 @@
           29,
           30,
           25,
-          30
+          30,
+          34
         ],
         "trend": "up"
       },
       {
-        "avgTop5": 49.8,
-        "buyOrders": 6,
+        "avgTop5": 50.0,
+        "buyOrders": 4,
         "change24h": 0,
         "change24hPct": 0,
-        "change7d": -3,
-        "change7dPct": -6,
+        "change7d": -5,
+        "change7dPct": -9,
         "ducats": 205,
         "ducatsPerPlat": 4.1,
         "high5BuyPlat": [
-          38,
-          35,
-          35,
+          30,
+          30,
           30,
           30
         ],
         "low5SellPlat": [
-          49,
+          50,
           50,
           50,
           50,
           50
         ],
-        "maxBuyPlat": 38,
+        "maxBuyPlat": 30,
         "median": 50,
-        "minSellPlat": 49,
+        "minSellPlat": 50,
         "nom": "Revenant Prime Set",
         "rang": null,
-        "sellOrders": 93,
+        "sellOrders": 68,
         "slug": "revenant_prime_set",
         "spark": [
-          55,
           48,
           50,
           49,
@@ -1817,42 +1795,40 @@
           49,
           50,
           50,
+          50,
           50
         ],
         "trend": "flat"
       },
       {
-        "avgTop5": 36.6,
-        "buyOrders": 5,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": -5,
-        "change7dPct": -12,
+        "avgTop5": 40.0,
+        "buyOrders": 3,
+        "change24h": 5,
+        "change24hPct": 14,
+        "change7d": 5,
+        "change7dPct": 14,
         "ducats": 225,
-        "ducatsPerPlat": 6.43,
+        "ducatsPerPlat": 5.62,
         "high5BuyPlat": [
           30,
-          25,
-          20,
           20,
           20
         ],
         "low5SellPlat": [
-          34,
-          34,
-          35,
+          40,
+          40,
+          40,
           40,
           40
         ],
         "maxBuyPlat": 30,
-        "median": 35,
-        "minSellPlat": 34,
+        "median": 40,
+        "minSellPlat": 40,
         "nom": "Rhino Prime Set",
         "rang": null,
-        "sellOrders": 56,
+        "sellOrders": 46,
         "slug": "rhino_prime_set",
         "spark": [
-          49,
           50,
           50,
           50,
@@ -1865,39 +1841,40 @@
           40,
           35,
           35,
-          35
+          35,
+          40
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
         "avgTop5": 50.0,
-        "buyOrders": 9,
-        "change24h": 1,
-        "change24hPct": 2,
+        "buyOrders": 7,
+        "change24h": 0,
+        "change24hPct": 0,
         "change7d": 0,
         "change7dPct": 0,
         "ducats": 225,
         "ducatsPerPlat": 4.5,
         "high5BuyPlat": [
-          41,
           40,
           40,
-          36,
-          35
+          35,
+          35,
+          30
         ],
         "low5SellPlat": [
+          49,
           50,
           50,
           50,
-          50,
-          50
+          51
         ],
-        "maxBuyPlat": 41,
+        "maxBuyPlat": 40,
         "median": 50,
-        "minSellPlat": 50,
+        "minSellPlat": 49,
         "nom": "Saryn Prime Set",
         "rang": null,
-        "sellOrders": 102,
+        "sellOrders": 61,
         "slug": "saryn_prime_set",
         "spark": [
           50,
@@ -1911,44 +1888,41 @@
           50,
           50,
           50,
-          50,
           49,
+          50,
           50
         ],
-        "trend": "up"
+        "trend": "flat"
       },
       {
-        "avgTop5": 63.8,
-        "buyOrders": 7,
-        "change24h": -1,
-        "change24hPct": -2,
-        "change7d": 0,
-        "change7dPct": 0,
+        "avgTop5": 68.0,
+        "buyOrders": 3,
+        "change24h": 5,
+        "change24hPct": 8,
+        "change7d": 4,
+        "change7dPct": 6,
         "ducats": 205,
-        "ducatsPerPlat": 3.2,
+        "ducatsPerPlat": 2.97,
         "high5BuyPlat": [
-          50,
-          44,
+          45,
           40,
-          40,
-          40
+          30
         ],
         "low5SellPlat": [
-          62,
-          63,
-          64,
           65,
-          65
+          68,
+          69,
+          69,
+          69
         ],
-        "maxBuyPlat": 50,
-        "median": 64,
-        "minSellPlat": 62,
+        "maxBuyPlat": 45,
+        "median": 69,
+        "minSellPlat": 65,
         "nom": "Titania Prime Set",
         "rang": null,
-        "sellOrders": 82,
+        "sellOrders": 68,
         "slug": "titania_prime_set",
         "spark": [
-          65,
           60,
           66,
           65,
@@ -1961,44 +1935,46 @@
           65,
           65,
           65,
-          64
+          64,
+          69
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 49.4,
-        "buyOrders": 3,
-        "change24h": 1,
-        "change24hPct": 2,
+        "avgTop5": 54.0,
+        "buyOrders": 5,
+        "change24h": 5,
+        "change24hPct": 10,
         "change7d": 0,
         "change7dPct": 0,
         "ducats": 130,
-        "ducatsPerPlat": 2.6,
+        "ducatsPerPlat": 2.36,
         "high5BuyPlat": [
           35,
-          33,
-          30
+          32,
+          30,
+          28,
+          25
         ],
         "low5SellPlat": [
-          48,
-          49,
           50,
-          50,
-          50
+          55,
+          55,
+          55,
+          55
         ],
         "maxBuyPlat": 35,
-        "median": 50,
-        "minSellPlat": 48,
+        "median": 55,
+        "minSellPlat": 50,
         "nom": "Trinity Prime Set",
         "rang": null,
-        "sellOrders": 56,
+        "sellOrders": 33,
         "slug": "trinity_prime_set",
         "spark": [
           50,
           50,
           50,
           50,
-          50,
           49,
           50,
           55,
@@ -2007,42 +1983,42 @@
           49,
           50,
           49,
-          50
+          50,
+          55
         ],
         "trend": "up"
       },
       {
-        "avgTop5": 65.4,
-        "buyOrders": 8,
-        "change24h": -3,
-        "change24hPct": -4,
-        "change7d": -5,
-        "change7dPct": -7,
+        "avgTop5": 69.4,
+        "buyOrders": 7,
+        "change24h": 4,
+        "change24hPct": 6,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 225,
-        "ducatsPerPlat": 3.46,
+        "ducatsPerPlat": 3.26,
         "high5BuyPlat": [
-          55,
+          52,
           52,
           50,
-          45,
-          40
+          50,
+          45
         ],
         "low5SellPlat": [
-          65,
-          65,
-          65,
-          65,
-          67
+          69,
+          69,
+          69,
+          70,
+          70
         ],
-        "maxBuyPlat": 55,
-        "median": 65,
-        "minSellPlat": 65,
+        "maxBuyPlat": 52,
+        "median": 69,
+        "minSellPlat": 69,
         "nom": "Valkyr Prime Set",
         "rang": null,
-        "sellOrders": 51,
+        "sellOrders": 27,
         "slug": "valkyr_prime_set",
         "spark": [
-          68,
           69,
           70,
           70,
@@ -2055,19 +2031,20 @@
           70,
           67,
           68,
-          65
+          65,
+          69
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 106.6,
-        "buyOrders": 13,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": -4,
-        "change7dPct": -4,
+        "avgTop5": 110.0,
+        "buyOrders": 11,
+        "change24h": 5,
+        "change24hPct": 5,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 290,
-        "ducatsPerPlat": 2.76,
+        "ducatsPerPlat": 2.64,
         "high5BuyPlat": [
           90,
           90,
@@ -2076,21 +2053,20 @@
           90
         ],
         "low5SellPlat": [
-          105,
-          105,
-          105,
-          108,
+          110,
+          110,
+          110,
+          110,
           110
         ],
         "maxBuyPlat": 90,
-        "median": 105,
-        "minSellPlat": 105,
+        "median": 110,
+        "minSellPlat": 110,
         "nom": "Vauban Prime Set",
         "rang": null,
-        "sellOrders": 53,
+        "sellOrders": 28,
         "slug": "vauban_prime_set",
         "spark": [
-          110,
           110,
           110,
           110,
@@ -2103,25 +2079,25 @@
           115,
           109,
           105,
-          105
+          105,
+          110
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
         "avgTop5": 40.0,
-        "buyOrders": 7,
+        "buyOrders": 4,
         "change24h": 0,
         "change24hPct": 0,
-        "change7d": -8,
-        "change7dPct": -17,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 180,
         "ducatsPerPlat": 4.5,
         "high5BuyPlat": [
-          31,
-          30,
-          30,
-          25,
-          25
+          33,
+          20,
+          20,
+          15
         ],
         "low5SellPlat": [
           40,
@@ -2130,21 +2106,21 @@
           40,
           40
         ],
-        "maxBuyPlat": 31,
+        "maxBuyPlat": 33,
         "median": 40,
         "minSellPlat": 40,
         "nom": "Volt Prime Set",
         "rang": null,
-        "sellOrders": 82,
+        "sellOrders": 63,
         "slug": "volt_prime_set",
         "spark": [
-          49,
           50,
           50,
           50,
           49,
           48,
           48,
+          40,
           40,
           40,
           40,
@@ -2156,37 +2132,36 @@
         "trend": "flat"
       },
       {
-        "avgTop5": 59.8,
-        "buyOrders": 11,
-        "change24h": 2,
-        "change24hPct": 3,
-        "change7d": 0,
-        "change7dPct": 0,
+        "avgTop5": 60.0,
+        "buyOrders": 5,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": 3,
+        "change7dPct": 5,
         "ducats": 225,
         "ducatsPerPlat": 3.75,
         "high5BuyPlat": [
-          50,
+          46,
           45,
-          45,
-          45,
-          42
+          42,
+          40,
+          30
         ],
         "low5SellPlat": [
-          59,
+          60,
           60,
           60,
           60,
           60
         ],
-        "maxBuyPlat": 50,
+        "maxBuyPlat": 46,
         "median": 60,
-        "minSellPlat": 59,
+        "minSellPlat": 60,
         "nom": "Wisp Prime Set",
         "rang": null,
-        "sellOrders": 84,
+        "sellOrders": 72,
         "slug": "wisp_prime_set",
         "spark": [
-          63,
           65,
           65,
           60,
@@ -2199,25 +2174,24 @@
           60,
           59,
           58,
+          60,
           60
         ],
-        "trend": "up"
+        "trend": "flat"
       },
       {
         "avgTop5": 70.0,
-        "buyOrders": 10,
+        "buyOrders": 3,
         "change24h": 0,
         "change24hPct": 0,
-        "change7d": 0,
-        "change7dPct": 0,
+        "change7d": 1,
+        "change7dPct": 1,
         "ducats": 205,
         "ducatsPerPlat": 2.93,
         "high5BuyPlat": [
-          65,
-          60,
-          55,
-          55,
-          52
+          51,
+          50,
+          35
         ],
         "low5SellPlat": [
           70,
@@ -2226,15 +2200,14 @@
           70,
           70
         ],
-        "maxBuyPlat": 65,
+        "maxBuyPlat": 51,
         "median": 70,
         "minSellPlat": 70,
         "nom": "Wukong Prime Set",
         "rang": null,
-        "sellOrders": 68,
+        "sellOrders": 48,
         "slug": "wukong_prime_set",
         "spark": [
-          70,
           70,
           70,
           70,
@@ -2247,42 +2220,42 @@
           70,
           69,
           70,
+          70,
           70
         ],
         "trend": "flat"
       },
       {
-        "avgTop5": 79.0,
-        "buyOrders": 9,
-        "change24h": 5,
-        "change24hPct": 7,
-        "change7d": 5,
-        "change7dPct": 7,
+        "avgTop5": 77.8,
+        "buyOrders": 5,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": 7,
+        "change7dPct": 10,
         "ducats": 205,
         "ducatsPerPlat": 2.56,
         "high5BuyPlat": [
-          61,
-          61,
           56,
-          55,
-          50
+          56,
+          56,
+          42,
+          25
         ],
         "low5SellPlat": [
+          74,
           75,
-          80,
           80,
           80,
           80
         ],
-        "maxBuyPlat": 61,
+        "maxBuyPlat": 56,
         "median": 80,
-        "minSellPlat": 75,
+        "minSellPlat": 74,
         "nom": "Zephyr Prime Set",
         "rang": null,
-        "sellOrders": 34,
+        "sellOrders": 26,
         "slug": "zephyr_prime_set",
         "spark": [
-          75,
           75,
           74,
           75,
@@ -2295,42 +2268,41 @@
           75,
           75,
           75,
+          80,
           80
         ],
-        "trend": "up"
+        "trend": "flat"
       },
       {
-        "avgTop5": 41.6,
-        "buyOrders": 5,
-        "change24h": 1,
-        "change24hPct": 2,
-        "change7d": -9,
-        "change7dPct": -18,
+        "avgTop5": 43.2,
+        "buyOrders": 4,
+        "change24h": 2,
+        "change24hPct": 5,
+        "change7d": -5,
+        "change7dPct": -10,
         "ducats": 175,
-        "ducatsPerPlat": 4.27,
+        "ducatsPerPlat": 4.07,
         "high5BuyPlat": [
-          35,
           30,
           30,
           25,
-          15
+          22
         ],
         "low5SellPlat": [
           40,
-          40,
-          41,
           43,
-          44
+          43,
+          45,
+          45
         ],
-        "maxBuyPlat": 35,
-        "median": 41,
+        "maxBuyPlat": 30,
+        "median": 43,
         "minSellPlat": 40,
         "nom": "Soma Prime Set",
         "rang": null,
-        "sellOrders": 48,
+        "sellOrders": 31,
         "slug": "soma_prime_set",
         "spark": [
-          49,
           49,
           49,
           50,
@@ -2343,42 +2315,41 @@
           50,
           40,
           40,
-          41
+          41,
+          43
         ],
         "trend": "up"
       },
       {
-        "alert": "spike",
-        "avgTop5": 37.6,
+        "avgTop5": 41.8,
         "buyOrders": 4,
-        "change24h": 6,
-        "change24hPct": 18,
-        "change7d": -8,
-        "change7dPct": -17,
+        "change24h": 1,
+        "change24hPct": 3,
+        "change7d": -3,
+        "change7dPct": -7,
         "ducats": 175,
-        "ducatsPerPlat": 4.49,
+        "ducatsPerPlat": 4.38,
         "high5BuyPlat": [
-          24,
-          24,
-          22,
+          35,
+          25,
+          23,
           20
         ],
         "low5SellPlat": [
-          34,
-          35,
           39,
           40,
-          40
+          40,
+          45,
+          45
         ],
-        "maxBuyPlat": 24,
-        "median": 39,
-        "minSellPlat": 34,
+        "maxBuyPlat": 35,
+        "median": 40,
+        "minSellPlat": 39,
         "nom": "Boltor Prime Set",
         "rang": null,
-        "sellOrders": 40,
+        "sellOrders": 29,
         "slug": "boltor_prime_set",
         "spark": [
-          49,
           49,
           50,
           49,
@@ -2391,43 +2362,41 @@
           40,
           34,
           33,
-          39
+          39,
+          40
         ],
         "trend": "up"
       },
       {
         "alert": "drop",
-        "avgTop5": 6.8,
-        "buyOrders": 7,
+        "avgTop5": 6.2,
+        "buyOrders": 3,
         "change24h": -2,
-        "change24hPct": -22,
-        "change7d": 0,
-        "change7dPct": 0,
+        "change24hPct": -29,
+        "change7d": -3,
+        "change7dPct": -38,
         "ducats": 110,
-        "ducatsPerPlat": 15.71,
+        "ducatsPerPlat": 22.0,
         "high5BuyPlat": [
-          6,
-          6,
-          6,
+          5,
           5,
           5
         ],
         "low5SellPlat": [
           5,
-          6,
-          7,
+          5,
+          5,
           8,
           8
         ],
-        "maxBuyPlat": 6,
-        "median": 7,
+        "maxBuyPlat": 5,
+        "median": 5,
         "minSellPlat": 5,
         "nom": "Braton Prime Set",
         "rang": null,
-        "sellOrders": 56,
+        "sellOrders": 34,
         "slug": "braton_prime_set",
         "spark": [
-          5,
           8,
           6,
           6,
@@ -2440,22 +2409,21 @@
           7,
           7,
           9,
-          7
+          7,
+          5
         ],
         "trend": "down"
       },
       {
-        "alert": "drop",
         "avgTop5": 9.8,
-        "buyOrders": 3,
-        "change24h": -5,
-        "change24hPct": -33,
-        "change7d": -5,
-        "change7dPct": -33,
+        "buyOrders": 2,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 90,
         "ducatsPerPlat": 9.0,
         "high5BuyPlat": [
-          6,
           5,
           4
         ],
@@ -2466,15 +2434,14 @@
           10,
           10
         ],
-        "maxBuyPlat": 6,
+        "maxBuyPlat": 5,
         "median": 10,
         "minSellPlat": 9,
         "nom": "Burston Prime Set",
         "rang": null,
-        "sellOrders": 40,
+        "sellOrders": 33,
         "slug": "burston_prime_set",
         "spark": [
-          7,
           8,
           10,
           10,
@@ -2487,42 +2454,43 @@
           14,
           10,
           15,
+          10,
           10
         ],
-        "trend": "down"
+        "trend": "flat"
       },
       {
-        "avgTop5": 51.0,
+        "alert": "spike",
+        "avgTop5": 57.6,
         "buyOrders": 6,
-        "change24h": -5,
-        "change24hPct": -9,
-        "change7d": -20,
-        "change7dPct": -29,
+        "change24h": 10,
+        "change24hPct": 20,
+        "change7d": 10,
+        "change7dPct": 20,
         "ducats": 60,
-        "ducatsPerPlat": 1.2,
+        "ducatsPerPlat": 1.0,
         "high5BuyPlat": [
-          40,
           35,
           35,
-          35,
+          30,
+          25,
           20
         ],
         "low5SellPlat": [
-          50,
-          50,
-          50,
-          50,
-          55
+          45,
+          45,
+          60,
+          68,
+          70
         ],
-        "maxBuyPlat": 40,
-        "median": 50,
-        "minSellPlat": 50,
+        "maxBuyPlat": 35,
+        "median": 60,
+        "minSellPlat": 45,
         "nom": "Latron Prime Set",
         "rang": null,
-        "sellOrders": 33,
+        "sellOrders": 15,
         "slug": "latron_prime_set",
         "spark": [
-          74,
           70,
           75,
           70,
@@ -2535,46 +2503,42 @@
           55,
           45,
           55,
-          50
+          50,
+          60
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "alert": "spike",
-        "avgTop5": 9.0,
-        "buyOrders": 5,
-        "change24h": 2,
-        "change24hPct": 29,
-        "change7d": 1,
-        "change7dPct": 12,
+        "avgTop5": 8.6,
+        "buyOrders": 2,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": -1,
+        "change7dPct": -10,
         "ducats": 115,
         "ducatsPerPlat": 12.78,
         "high5BuyPlat": [
-          7,
           6,
-          6,
-          5,
           5
         ],
         "low5SellPlat": [
-          8,
+          7,
+          7,
           9,
-          9,
-          9,
+          10,
           10
         ],
-        "maxBuyPlat": 7,
+        "maxBuyPlat": 6,
         "median": 9,
-        "minSellPlat": 8,
+        "minSellPlat": 7,
         "nom": "Paris Prime Set",
         "rang": null,
-        "sellOrders": 48,
+        "sellOrders": 24,
         "slug": "paris_prime_set",
         "spark": [
           8,
           8,
           8,
-          8,
           10,
           8,
           8,
@@ -2584,42 +2548,42 @@
           8,
           7,
           7,
+          9,
           9
         ],
-        "trend": "up"
+        "trend": "flat"
       },
       {
-        "avgTop5": 59.4,
+        "avgTop5": 60.6,
         "buyOrders": 5,
         "change24h": 0,
         "change24hPct": 0,
-        "change7d": 5,
-        "change7dPct": 9,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 205,
         "ducatsPerPlat": 3.42,
         "high5BuyPlat": [
-          40,
-          40,
-          35,
-          35,
+          36,
+          36,
+          32,
+          25,
           25
         ],
         "low5SellPlat": [
-          58,
+          59,
           59,
           60,
           60,
-          60
+          65
         ],
-        "maxBuyPlat": 40,
+        "maxBuyPlat": 36,
         "median": 60,
-        "minSellPlat": 58,
+        "minSellPlat": 59,
         "nom": "Tigris Prime Set",
         "rang": null,
-        "sellOrders": 27,
+        "sellOrders": 17,
         "slug": "tigris_prime_set",
         "spark": [
-          55,
           58,
           54,
           55,
@@ -2632,42 +2596,41 @@
           55,
           58,
           60,
+          60,
           60
         ],
         "trend": "flat"
       },
       {
-        "avgTop5": 72.4,
-        "buyOrders": 6,
-        "change24h": 3,
-        "change24hPct": 4,
-        "change7d": -2,
-        "change7dPct": -3,
+        "avgTop5": 73.2,
+        "buyOrders": 4,
+        "change24h": 1,
+        "change24hPct": 1,
+        "change7d": -1,
+        "change7dPct": -1,
         "ducats": 175,
-        "ducatsPerPlat": 2.4,
+        "ducatsPerPlat": 2.36,
         "high5BuyPlat": [
-          55,
-          55,
-          55,
-          55,
-          30
+          40,
+          40,
+          40,
+          25
         ],
         "low5SellPlat": [
-          69,
           70,
           73,
-          75,
+          74,
+          74,
           75
         ],
-        "maxBuyPlat": 55,
-        "median": 73,
-        "minSellPlat": 69,
+        "maxBuyPlat": 40,
+        "median": 74,
+        "minSellPlat": 70,
         "nom": "Sybaris Prime Set",
         "rang": null,
-        "sellOrders": 25,
+        "sellOrders": 24,
         "slug": "sybaris_prime_set",
         "spark": [
-          73,
           78,
           70,
           70,
@@ -2680,42 +2643,42 @@
           70,
           75,
           70,
-          73
+          73,
+          74
         ],
         "trend": "up"
       },
       {
-        "avgTop5": 94.0,
-        "buyOrders": 7,
+        "avgTop5": 87.8,
+        "buyOrders": 12,
         "change24h": -5,
         "change24hPct": -5,
-        "change7d": 14,
-        "change7dPct": 18,
+        "change7d": -6,
+        "change7dPct": -6,
         "ducats": 225,
-        "ducatsPerPlat": 2.39,
+        "ducatsPerPlat": 2.53,
         "high5BuyPlat": [
-          80,
-          80,
           70,
-          66,
-          60
+          70,
+          70,
+          70,
+          70
         ],
         "low5SellPlat": [
+          85,
+          85,
+          89,
           90,
-          92,
-          94,
-          95,
-          99
+          90
         ],
-        "maxBuyPlat": 80,
-        "median": 94,
-        "minSellPlat": 90,
+        "maxBuyPlat": 70,
+        "median": 89,
+        "minSellPlat": 85,
         "nom": "Vectis Prime Set",
         "rang": null,
-        "sellOrders": 16,
+        "sellOrders": 24,
         "slug": "vectis_prime_set",
         "spark": [
-          130,
           120,
           120,
           115,
@@ -2728,41 +2691,42 @@
           100,
           100,
           99,
-          94
+          94,
+          89
         ],
         "trend": "down"
       },
       {
-        "avgTop5": 45.0,
-        "buyOrders": 4,
-        "change24h": -5,
-        "change24hPct": -10,
-        "change7d": -4,
-        "change7dPct": -8,
+        "avgTop5": 48.0,
+        "buyOrders": 5,
+        "change24h": 5,
+        "change24hPct": 11,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 185,
-        "ducatsPerPlat": 4.11,
+        "ducatsPerPlat": 3.7,
         "high5BuyPlat": [
-          30,
           24,
-          20,
-          20
+          24,
+          24,
+          24,
+          22
         ],
         "low5SellPlat": [
-          35,
           45,
           45,
           50,
+          50,
           50
         ],
-        "maxBuyPlat": 30,
-        "median": 45,
-        "minSellPlat": 35,
+        "maxBuyPlat": 24,
+        "median": 50,
+        "minSellPlat": 45,
         "nom": "Rubico Prime Set",
         "rang": null,
-        "sellOrders": 26,
+        "sellOrders": 27,
         "slug": "rubico_prime_set",
         "spark": [
-          45,
           47,
           44,
           49,
@@ -2775,40 +2739,41 @@
           50,
           45,
           50,
-          45
+          45,
+          50
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 61.4,
-        "buyOrders": 3,
-        "change24h": -10,
-        "change24hPct": -14,
-        "change7d": 1,
-        "change7dPct": 2,
+        "avgTop5": 59.0,
+        "buyOrders": 4,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": -5,
+        "change7dPct": -8,
         "ducats": 225,
         "ducatsPerPlat": 3.75,
         "high5BuyPlat": [
           40,
-          36,
-          20
+          40,
+          40,
+          40
         ],
         "low5SellPlat": [
-          54,
-          59,
+          55,
           60,
-          65,
-          69
+          60,
+          60,
+          60
         ],
         "maxBuyPlat": 40,
         "median": 60,
-        "minSellPlat": 54,
+        "minSellPlat": 55,
         "nom": "Baza Prime Set",
         "rang": null,
-        "sellOrders": 17,
+        "sellOrders": 24,
         "slug": "baza_prime_set",
         "spark": [
-          60,
           55,
           50,
           51,
@@ -2821,42 +2786,42 @@
           55,
           60,
           70,
+          60,
           60
         ],
-        "trend": "down"
+        "trend": "flat"
       },
       {
-        "avgTop5": 73.6,
+        "avgTop5": 74.4,
         "buyOrders": 7,
-        "change24h": -3,
-        "change24hPct": -4,
-        "change7d": -5,
-        "change7dPct": -6,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 260,
         "ducatsPerPlat": 3.47,
         "high5BuyPlat": [
-          57,
-          57,
-          57,
-          55,
-          50
+          56,
+          56,
+          56,
+          47,
+          45
         ],
         "low5SellPlat": [
-          70,
+          67,
           70,
           75,
-          75,
-          78
+          80,
+          80
         ],
-        "maxBuyPlat": 57,
+        "maxBuyPlat": 56,
         "median": 75,
-        "minSellPlat": 70,
+        "minSellPlat": 67,
         "nom": "Tenora Prime Set",
         "rang": null,
-        "sellOrders": 12,
+        "sellOrders": 19,
         "slug": "tenora_prime_set",
         "spark": [
-          80,
           80,
           75,
           80,
@@ -2869,40 +2834,39 @@
           75,
           79,
           78,
+          75,
           75
         ],
-        "trend": "down"
+        "trend": "flat"
       },
       {
-        "avgTop5": 35.6,
-        "buyOrders": 3,
-        "change24h": -5,
-        "change24hPct": -12,
-        "change7d": 0,
-        "change7dPct": 0,
+        "avgTop5": 34.4,
+        "buyOrders": 2,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": -4,
+        "change7dPct": -10,
         "ducats": 175,
         "ducatsPerPlat": 5.0,
         "high5BuyPlat": [
           25,
-          15,
-          10
+          25
         ],
         "low5SellPlat": [
-          30,
+          32,
           33,
           35,
-          40,
-          40
+          35,
+          37
         ],
         "maxBuyPlat": 25,
         "median": 35,
-        "minSellPlat": 30,
+        "minSellPlat": 32,
         "nom": "Stradavar Prime Set",
         "rang": null,
-        "sellOrders": 28,
+        "sellOrders": 39,
         "slug": "stradavar_prime_set",
         "spark": [
-          40,
           35,
           40,
           38,
@@ -2915,40 +2879,41 @@
           36,
           38,
           40,
+          35,
           35
         ],
-        "trend": "down"
+        "trend": "flat"
       },
       {
-        "avgTop5": 74.2,
-        "buyOrders": 3,
-        "change24h": -1,
-        "change24hPct": -1,
-        "change7d": -6,
-        "change7dPct": -8,
+        "avgTop5": 74.8,
+        "buyOrders": 4,
+        "change24h": 1,
+        "change24hPct": 1,
+        "change7d": -5,
+        "change7dPct": -6,
         "ducats": 260,
-        "ducatsPerPlat": 3.51,
+        "ducatsPerPlat": 3.47,
         "high5BuyPlat": [
-          55,
-          40,
-          30
+          80,
+          51,
+          50,
+          50
         ],
         "low5SellPlat": [
-          73,
           74,
-          74,
+          75,
+          75,
           75,
           75
         ],
-        "maxBuyPlat": 55,
-        "median": 74,
-        "minSellPlat": 73,
+        "maxBuyPlat": 80,
+        "median": 75,
+        "minSellPlat": 74,
         "nom": "Corinth Prime Set",
         "rang": null,
-        "sellOrders": 23,
+        "sellOrders": 17,
         "slug": "corinth_prime_set",
         "spark": [
-          73,
           70,
           73,
           70,
@@ -2961,42 +2926,40 @@
           70,
           70,
           75,
-          74
+          74,
+          75
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 43.6,
-        "buyOrders": 5,
-        "change24h": 3,
-        "change24hPct": 7,
-        "change7d": 0,
-        "change7dPct": 0,
+        "avgTop5": 40.4,
+        "buyOrders": 3,
+        "change24h": -5,
+        "change24hPct": -11,
+        "change7d": -4,
+        "change7dPct": -9,
         "ducats": 205,
-        "ducatsPerPlat": 4.56,
+        "ducatsPerPlat": 5.12,
         "high5BuyPlat": [
           42,
-          35,
-          22,
-          20,
-          15
+          21,
+          20
         ],
         "low5SellPlat": [
           40,
-          43,
-          45,
-          45,
-          45
+          40,
+          40,
+          40,
+          42
         ],
         "maxBuyPlat": 42,
-        "median": 45,
+        "median": 40,
         "minSellPlat": 40,
         "nom": "Astilla Prime Set",
         "rang": null,
-        "sellOrders": 24,
+        "sellOrders": 20,
         "slug": "astilla_prime_set",
         "spark": [
-          44,
           43,
           45,
           45,
@@ -3009,42 +2972,41 @@
           45,
           38,
           42,
-          45
+          45,
+          40
         ],
-        "trend": "up"
+        "trend": "down"
       },
       {
-        "avgTop5": 70.4,
-        "buyOrders": 5,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": -5,
-        "change7dPct": -7,
+        "avgTop5": 74.8,
+        "buyOrders": 4,
+        "change24h": 5,
+        "change24hPct": 7,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 260,
-        "ducatsPerPlat": 3.71,
+        "ducatsPerPlat": 3.47,
         "high5BuyPlat": [
-          60,
+          56,
           55,
-          41,
-          30,
+          48,
           20
         ],
         "low5SellPlat": [
-          65,
           70,
-          70,
-          73,
-          74
+          75,
+          75,
+          75,
+          79
         ],
-        "maxBuyPlat": 60,
-        "median": 70,
-        "minSellPlat": 65,
+        "maxBuyPlat": 56,
+        "median": 75,
+        "minSellPlat": 70,
         "nom": "Panthera Prime Set",
         "rang": null,
-        "sellOrders": 18,
+        "sellOrders": 16,
         "slug": "panthera_prime_set",
         "spark": [
-          75,
           70,
           70,
           75,
@@ -3057,37 +3019,39 @@
           80,
           70,
           70,
-          70
+          70,
+          75
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "alert": "drop",
-        "avgTop5": 6.0,
-        "buyOrders": 0,
-        "change24h": -3,
-        "change24hPct": -38,
-        "change7d": -2,
-        "change7dPct": -29,
+        "alert": "spike",
+        "avgTop5": 8.0,
+        "buyOrders": 1,
+        "change24h": 3,
+        "change24hPct": 60,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 55,
-        "ducatsPerPlat": 11.0,
-        "high5BuyPlat": [],
-        "low5SellPlat": [
-          5,
-          5,
-          5,
-          7,
-          8
+        "ducatsPerPlat": 6.88,
+        "high5BuyPlat": [
+          3
         ],
-        "maxBuyPlat": null,
-        "median": 5,
-        "minSellPlat": 5,
+        "low5SellPlat": [
+          7,
+          7,
+          8,
+          9,
+          9
+        ],
+        "maxBuyPlat": 3,
+        "median": 8,
+        "minSellPlat": 7,
         "nom": "Lex Prime Set",
         "rang": null,
-        "sellOrders": 35,
+        "sellOrders": 23,
         "slug": "lex_prime_set",
         "spark": [
-          8,
           10,
           7,
           8,
@@ -3100,13 +3064,14 @@
           7,
           9,
           8,
-          5
+          5,
+          8
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 24.6,
-        "buyOrders": 5,
+        "avgTop5": 24.8,
+        "buyOrders": 3,
         "change24h": 0,
         "change24hPct": 0,
         "change7d": 0,
@@ -3114,28 +3079,25 @@
         "ducats": 75,
         "ducatsPerPlat": 3.0,
         "high5BuyPlat": [
-          18,
+          17,
           15,
-          15,
-          10,
-          6
+          10
         ],
         "low5SellPlat": [
-          23,
-          24,
+          20,
           25,
           25,
-          26
+          25,
+          29
         ],
-        "maxBuyPlat": 18,
+        "maxBuyPlat": 17,
         "median": 25,
-        "minSellPlat": 23,
+        "minSellPlat": 20,
         "nom": "Vasto Prime Set",
         "rang": null,
-        "sellOrders": 35,
+        "sellOrders": 30,
         "slug": "vasto_prime_set",
         "spark": [
-          25,
           24,
           24,
           25,
@@ -3148,41 +3110,40 @@
           25,
           27,
           25,
+          25,
           25
         ],
         "trend": "flat"
       },
       {
-        "avgTop5": 68.4,
-        "buyOrders": 3,
+        "avgTop5": 68.0,
+        "buyOrders": 2,
         "change24h": 1,
         "change24hPct": 1,
-        "change7d": 0,
-        "change7dPct": 0,
+        "change7d": 5,
+        "change7dPct": 8,
         "ducats": 350,
-        "ducatsPerPlat": 5.07,
+        "ducatsPerPlat": 5.0,
         "high5BuyPlat": [
           50,
-          45,
-          31
+          30
         ],
         "low5SellPlat": [
+          60,
           65,
-          69,
-          69,
-          69,
-          70
+          70,
+          70,
+          75
         ],
         "maxBuyPlat": 50,
-        "median": 69,
-        "minSellPlat": 65,
+        "median": 70,
+        "minSellPlat": 60,
         "nom": "Akbolto Prime Set",
         "rang": null,
         "sellOrders": 22,
         "slug": "akbolto_prime_set",
         "spark": [
           70,
-          70,
           68,
           70,
           65,
@@ -3194,23 +3155,22 @@
           65,
           65,
           68,
-          69
+          69,
+          70
         ],
         "trend": "up"
       },
       {
-        "avgTop5": 37.0,
-        "buyOrders": 6,
-        "change24h": -4,
-        "change24hPct": -10,
-        "change7d": -2,
-        "change7dPct": -5,
+        "avgTop5": 36.2,
+        "buyOrders": 3,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": -4,
+        "change7dPct": -10,
         "ducats": 145,
         "ducatsPerPlat": 4.14,
         "high5BuyPlat": [
-          30,
-          30,
-          25,
+          20,
           20,
           20
         ],
@@ -3218,18 +3178,17 @@
           35,
           35,
           35,
-          40,
-          40
+          37,
+          39
         ],
-        "maxBuyPlat": 30,
+        "maxBuyPlat": 20,
         "median": 35,
         "minSellPlat": 35,
         "nom": "Aklex Prime Set",
         "rang": null,
-        "sellOrders": 25,
+        "sellOrders": 20,
         "slug": "aklex_prime_set",
         "spark": [
-          34,
           39,
           39,
           30,
@@ -3242,42 +3201,41 @@
           40,
           40,
           39,
+          35,
           35
         ],
-        "trend": "down"
+        "trend": "flat"
       },
       {
-        "avgTop5": 109.4,
-        "buyOrders": 6,
+        "avgTop5": 109.2,
+        "buyOrders": 4,
         "change24h": 0,
         "change24hPct": 0,
-        "change7d": 5,
-        "change7dPct": 5,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 285,
         "ducatsPerPlat": 2.59,
         "high5BuyPlat": [
+          85,
           80,
-          80,
-          80,
-          65,
+          66,
           65
         ],
         "low5SellPlat": [
           108,
-          109,
+          108,
           110,
           110,
           110
         ],
-        "maxBuyPlat": 80,
+        "maxBuyPlat": 85,
         "median": 110,
         "minSellPlat": 108,
         "nom": "Akstiletto Prime Set",
         "rang": null,
-        "sellOrders": 11,
+        "sellOrders": 12,
         "slug": "akstiletto_prime_set",
         "spark": [
-          105,
           110,
           109,
           110,
@@ -3290,42 +3248,40 @@
           110,
           109,
           110,
+          110,
           110
         ],
         "trend": "flat"
       },
       {
-        "avgTop5": 83.0,
-        "buyOrders": 5,
-        "change24h": 5,
-        "change24hPct": 6,
-        "change7d": 5,
-        "change7dPct": 6,
+        "avgTop5": 79.8,
+        "buyOrders": 3,
+        "change24h": -5,
+        "change24hPct": -6,
+        "change7d": -5,
+        "change7dPct": -6,
         "ducats": 235,
-        "ducatsPerPlat": 2.76,
+        "ducatsPerPlat": 2.94,
         "high5BuyPlat": [
-          63,
-          63,
-          63,
-          63,
-          60
+          60,
+          60,
+          50
         ],
         "low5SellPlat": [
+          75,
+          79,
           80,
           80,
-          85,
-          85,
           85
         ],
-        "maxBuyPlat": 63,
-        "median": 85,
-        "minSellPlat": 80,
+        "maxBuyPlat": 60,
+        "median": 80,
+        "minSellPlat": 75,
         "nom": "Aksomati Prime Set",
         "rang": null,
-        "sellOrders": 17,
+        "sellOrders": 19,
         "slug": "aksomati_prime_set",
         "spark": [
-          80,
           87,
           80,
           80,
@@ -3338,42 +3294,42 @@
           79,
           85,
           80,
-          85
+          85,
+          80
         ],
-        "trend": "up"
+        "trend": "down"
       },
       {
-        "avgTop5": 96.6,
-        "buyOrders": 7,
-        "change24h": -1,
-        "change24hPct": -1,
-        "change7d": -10,
-        "change7dPct": -9,
+        "avgTop5": 99.4,
+        "buyOrders": 9,
+        "change24h": 1,
+        "change24hPct": 1,
+        "change7d": 10,
+        "change7dPct": 11,
         "ducats": 350,
-        "ducatsPerPlat": 3.54,
+        "ducatsPerPlat": 3.5,
         "high5BuyPlat": [
-          75,
-          75,
-          75,
+          76,
+          76,
+          76,
           75,
           75
         ],
         "low5SellPlat": [
-          90,
+          92,
           95,
-          99,
-          99,
-          100
+          100,
+          100,
+          110
         ],
-        "maxBuyPlat": 75,
-        "median": 99,
-        "minSellPlat": 90,
+        "maxBuyPlat": 76,
+        "median": 100,
+        "minSellPlat": 92,
         "nom": "Akjagara Prime Set",
         "rang": null,
-        "sellOrders": 11,
+        "sellOrders": 16,
         "slug": "akjagara_prime_set",
         "spark": [
-          110,
           110,
           118,
           108,
@@ -3386,37 +3342,36 @@
           100,
           100,
           100,
-          99
+          99,
+          100
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "alert": "drop",
         "avgTop5": 8.2,
         "buyOrders": 0,
-        "change24h": -2,
-        "change24hPct": -20,
-        "change7d": 0,
-        "change7dPct": 0,
+        "change24h": 1,
+        "change24hPct": 12,
+        "change7d": -1,
+        "change7dPct": -10,
         "ducats": 60,
-        "ducatsPerPlat": 7.5,
+        "ducatsPerPlat": 6.67,
         "high5BuyPlat": [],
         "low5SellPlat": [
-          7,
-          8,
-          8,
-          8,
+          6,
+          6,
+          9,
+          10,
           10
         ],
         "maxBuyPlat": null,
-        "median": 8,
-        "minSellPlat": 7,
+        "median": 9,
+        "minSellPlat": 6,
         "nom": "Akbronco Prime Set",
         "rang": null,
-        "sellOrders": 18,
+        "sellOrders": 22,
         "slug": "akbronco_prime_set",
         "spark": [
-          8,
           10,
           10,
           9,
@@ -3429,42 +3384,37 @@
           8,
           9,
           10,
-          8
+          8,
+          9
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 32.0,
-        "buyOrders": 5,
-        "change24h": -5,
-        "change24hPct": -14,
-        "change7d": -5,
-        "change7dPct": -14,
+        "alert": "spike",
+        "avgTop5": 35.4,
+        "buyOrders": 0,
+        "change24h": 5,
+        "change24hPct": 17,
+        "change7d": 5,
+        "change7dPct": 17,
         "ducats": 160,
-        "ducatsPerPlat": 5.33,
-        "high5BuyPlat": [
-          25,
-          20,
-          18,
-          18,
-          10
-        ],
+        "ducatsPerPlat": 4.57,
+        "high5BuyPlat": [],
         "low5SellPlat": [
-          30,
-          30,
-          30,
+          28,
           35,
-          35
+          35,
+          39,
+          40
         ],
-        "maxBuyPlat": 25,
-        "median": 30,
-        "minSellPlat": 30,
+        "maxBuyPlat": null,
+        "median": 35,
+        "minSellPlat": 28,
         "nom": "Magnus Prime Set",
         "rang": null,
-        "sellOrders": 36,
+        "sellOrders": 25,
         "slug": "magnus_prime_set",
         "spark": [
-          33,
           30,
           30,
           30,
@@ -3477,42 +3427,40 @@
           34,
           35,
           35,
-          30
+          30,
+          35
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 39.8,
-        "buyOrders": 5,
+        "avgTop5": 40.0,
+        "buyOrders": 3,
         "change24h": 0,
         "change24hPct": 0,
-        "change7d": 2,
-        "change7dPct": 5,
+        "change7d": 1,
+        "change7dPct": 3,
         "ducats": 160,
         "ducatsPerPlat": 4.0,
         "high5BuyPlat": [
-          25,
+          24,
           20,
-          20,
-          15,
-          12
+          20
         ],
         "low5SellPlat": [
-          39,
+          40,
           40,
           40,
           40,
           40
         ],
-        "maxBuyPlat": 25,
+        "maxBuyPlat": 24,
         "median": 40,
-        "minSellPlat": 39,
+        "minSellPlat": 40,
         "nom": "Pandero Prime Set",
         "rang": null,
-        "sellOrders": 22,
+        "sellOrders": 25,
         "slug": "pandero_prime_set",
         "spark": [
-          45,
           40,
           37,
           36,
@@ -3525,42 +3473,41 @@
           40,
           40,
           40,
+          40,
           40
         ],
         "trend": "flat"
       },
       {
-        "avgTop5": 48.6,
-        "buyOrders": 11,
-        "change24h": 1,
-        "change24hPct": 2,
-        "change7d": 5,
-        "change7dPct": 11,
+        "avgTop5": 44.6,
+        "buyOrders": 4,
+        "change24h": -5,
+        "change24hPct": -10,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 160,
-        "ducatsPerPlat": 3.2,
+        "ducatsPerPlat": 3.56,
         "high5BuyPlat": [
-          30,
-          30,
-          30,
-          30,
-          30
+          20,
+          20,
+          20,
+          8
         ],
         "low5SellPlat": [
+          44,
+          44,
           45,
-          48,
-          50,
-          50,
-          50
+          45,
+          45
         ],
-        "maxBuyPlat": 30,
-        "median": 50,
-        "minSellPlat": 45,
+        "maxBuyPlat": 20,
+        "median": 45,
+        "minSellPlat": 44,
         "nom": "Zakti Prime Set",
         "rang": null,
-        "sellOrders": 16,
+        "sellOrders": 21,
         "slug": "zakti_prime_set",
         "spark": [
-          44,
           45,
           47,
           45,
@@ -3573,42 +3520,42 @@
           45,
           45,
           49,
-          50
+          50,
+          45
         ],
-        "trend": "up"
+        "trend": "down"
       },
       {
-        "avgTop5": 90.0,
-        "buyOrders": 10,
-        "change24h": 5,
-        "change24hPct": 6,
-        "change7d": 5,
-        "change7dPct": 6,
+        "avgTop5": 85.0,
+        "buyOrders": 5,
+        "change24h": -5,
+        "change24hPct": -6,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 345,
-        "ducatsPerPlat": 3.83,
+        "ducatsPerPlat": 4.06,
         "high5BuyPlat": [
-          70,
-          70,
-          70,
-          70,
-          70
+          67,
+          67,
+          67,
+          52,
+          50
         ],
         "low5SellPlat": [
-          90,
-          90,
-          90,
-          90,
+          82,
+          83,
+          85,
+          85,
           90
         ],
-        "maxBuyPlat": 70,
-        "median": 90,
-        "minSellPlat": 90,
+        "maxBuyPlat": 67,
+        "median": 85,
+        "minSellPlat": 82,
         "nom": "Spira Prime Set",
         "rang": null,
         "sellOrders": 22,
         "slug": "spira_prime_set",
         "spark": [
-          85,
           90,
           86,
           90,
@@ -3621,40 +3568,40 @@
           90,
           80,
           85,
-          90
+          90,
+          85
         ],
-        "trend": "up"
+        "trend": "down"
       },
       {
-        "avgTop5": 38.4,
+        "avgTop5": 38.8,
         "buyOrders": 3,
-        "change24h": -1,
-        "change24hPct": -2,
-        "change7d": 0,
-        "change7dPct": 0,
+        "change24h": 1,
+        "change24hPct": 3,
+        "change7d": 6,
+        "change7dPct": 18,
         "ducats": 75,
-        "ducatsPerPlat": 1.92,
+        "ducatsPerPlat": 1.88,
         "high5BuyPlat": [
-          11,
-          11,
-          11
+          12,
+          12,
+          12
         ],
         "low5SellPlat": [
-          35,
-          38,
-          39,
+          34,
+          40,
+          40,
           40,
           40
         ],
-        "maxBuyPlat": 11,
-        "median": 39,
-        "minSellPlat": 35,
+        "maxBuyPlat": 12,
+        "median": 40,
+        "minSellPlat": 34,
         "nom": "Hikou Prime Set",
         "rang": null,
-        "sellOrders": 28,
+        "sellOrders": 27,
         "slug": "hikou_prime_set",
         "spark": [
-          40,
           40,
           40,
           45,
@@ -3667,42 +3614,40 @@
           32,
           40,
           40,
-          39
+          39,
+          40
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 59.4,
-        "buyOrders": 5,
-        "change24h": -5,
-        "change24hPct": -8,
-        "change7d": -11,
-        "change7dPct": -16,
+        "avgTop5": 56.8,
+        "buyOrders": 3,
+        "change24h": -2,
+        "change24hPct": -3,
+        "change7d": -8,
+        "change7dPct": -12,
         "ducats": 250,
-        "ducatsPerPlat": 4.24,
+        "ducatsPerPlat": 4.39,
         "high5BuyPlat": [
           40,
           40,
-          40,
-          40,
-          31
+          40
         ],
         "low5SellPlat": [
-          59,
-          59,
-          59,
-          60,
+          54,
+          55,
+          57,
+          58,
           60
         ],
         "maxBuyPlat": 40,
-        "median": 59,
-        "minSellPlat": 59,
+        "median": 57,
+        "minSellPlat": 54,
         "nom": "Ballistica Prime Set",
         "rang": null,
-        "sellOrders": 47,
+        "sellOrders": 37,
         "slug": "ballistica_prime_set",
         "spark": [
-          70,
           70,
           65,
           75,
@@ -3715,36 +3660,40 @@
           70,
           60,
           64,
-          59
+          59,
+          57
         ],
         "trend": "down"
       },
       {
-        "avgTop5": 8.4,
-        "buyOrders": 0,
-        "change24h": 1,
-        "change24hPct": 12,
-        "change7d": 1,
-        "change7dPct": 12,
+        "alert": "drop",
+        "avgTop5": 6.4,
+        "buyOrders": 2,
+        "change24h": -3,
+        "change24hPct": -33,
+        "change7d": -4,
+        "change7dPct": -40,
         "ducats": 75,
-        "ducatsPerPlat": 8.33,
-        "high5BuyPlat": [],
+        "ducatsPerPlat": 12.5,
+        "high5BuyPlat": [
+          4,
+          3
+        ],
         "low5SellPlat": [
           5,
-          8,
-          9,
-          10,
-          10
+          6,
+          6,
+          7,
+          8
         ],
-        "maxBuyPlat": null,
-        "median": 9,
+        "maxBuyPlat": 4,
+        "median": 6,
         "minSellPlat": 5,
         "nom": "Bronco Prime Set",
         "rang": null,
-        "sellOrders": 30,
+        "sellOrders": 20,
         "slug": "bronco_prime_set",
         "spark": [
-          9,
           8,
           9,
           9,
@@ -3757,41 +3706,43 @@
           9,
           7,
           8,
-          9
+          9,
+          6
         ],
-        "trend": "up"
+        "trend": "down"
       },
       {
-        "avgTop5": 49.4,
-        "buyOrders": 4,
-        "change24h": -8,
-        "change24hPct": -14,
-        "change7d": -23,
-        "change7dPct": -32,
+        "alert": "spike",
+        "avgTop5": 65.4,
+        "buyOrders": 9,
+        "change24h": 15,
+        "change24hPct": 30,
+        "change7d": 5,
+        "change7dPct": 8,
         "ducats": 90,
-        "ducatsPerPlat": 1.8,
+        "ducatsPerPlat": 1.38,
         "high5BuyPlat": [
-          35,
-          30,
-          27,
-          26
+          49,
+          49,
+          49,
+          49,
+          49
         ],
         "low5SellPlat": [
-          48,
-          49,
-          50,
-          50,
-          50
+          65,
+          65,
+          65,
+          65,
+          67
         ],
-        "maxBuyPlat": 35,
-        "median": 50,
-        "minSellPlat": 48,
+        "maxBuyPlat": 49,
+        "median": 65,
+        "minSellPlat": 65,
         "nom": "Bo Prime Set",
         "rang": null,
-        "sellOrders": 22,
+        "sellOrders": 18,
         "slug": "bo_prime_set",
         "spark": [
-          70,
           70,
           75,
           80,
@@ -3804,39 +3755,38 @@
           75,
           49,
           58,
-          50
+          50,
+          65
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 8.4,
-        "buyOrders": 2,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": 3,
-        "change7dPct": 43,
+        "avgTop5": 8.2,
+        "buyOrders": 1,
+        "change24h": -1,
+        "change24hPct": -10,
+        "change7d": 1,
+        "change7dPct": 12,
         "ducats": 95,
-        "ducatsPerPlat": 9.5,
+        "ducatsPerPlat": 10.56,
         "high5BuyPlat": [
-          5,
           5
         ],
         "low5SellPlat": [
           5,
           7,
-          10,
+          9,
           10,
           10
         ],
         "maxBuyPlat": 5,
-        "median": 10,
+        "median": 9,
         "minSellPlat": 5,
         "nom": "Fang Prime Set",
         "rang": null,
-        "sellOrders": 36,
+        "sellOrders": 26,
         "slug": "fang_prime_set",
         "spark": [
-          9,
           10,
           10,
           8,
@@ -3849,39 +3799,43 @@
           8,
           9,
           10,
-          10
+          10,
+          9
         ],
-        "trend": "flat"
+        "trend": "down"
       },
       {
-        "avgTop5": 38.6,
-        "buyOrders": 2,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": -10,
-        "change7dPct": -20,
+        "alert": "spike",
+        "avgTop5": 46.0,
+        "buyOrders": 5,
+        "change24h": 11,
+        "change24hPct": 28,
+        "change7d": 6,
+        "change7dPct": 14,
         "ducats": 175,
-        "ducatsPerPlat": 4.49,
+        "ducatsPerPlat": 3.5,
         "high5BuyPlat": [
-          21,
+          40,
+          40,
+          30,
+          25,
           20
         ],
         "low5SellPlat": [
-          37,
-          38,
-          39,
-          39,
-          40
+          40,
+          40,
+          50,
+          50,
+          50
         ],
-        "maxBuyPlat": 21,
-        "median": 39,
-        "minSellPlat": 37,
+        "maxBuyPlat": 40,
+        "median": 50,
+        "minSellPlat": 40,
         "nom": "Ankyros Prime Set",
         "rang": null,
-        "sellOrders": 29,
+        "sellOrders": 23,
         "slug": "ankyros_prime_set",
         "spark": [
-          49,
           49,
           50,
           50,
@@ -3894,42 +3848,38 @@
           50,
           39,
           39,
-          39
+          39,
+          50
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "avgTop5": 29.8,
-        "buyOrders": 5,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": -5,
-        "change7dPct": -14,
+        "avgTop5": 35.0,
+        "buyOrders": 1,
+        "change24h": 4,
+        "change24hPct": 13,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 125,
-        "ducatsPerPlat": 4.17,
+        "ducatsPerPlat": 3.68,
         "high5BuyPlat": [
-          15,
-          15,
-          14,
-          13,
-          7
+          15
         ],
         "low5SellPlat": [
-          27,
-          28,
-          30,
-          30,
-          34
+          34,
+          34,
+          34,
+          35,
+          38
         ],
         "maxBuyPlat": 15,
-        "median": 30,
-        "minSellPlat": 27,
+        "median": 34,
+        "minSellPlat": 34,
         "nom": "Dakra Prime Set",
         "rang": null,
-        "sellOrders": 26,
+        "sellOrders": 25,
         "slug": "dakra_prime_set",
         "spark": [
-          35,
           30,
           35,
           35,
@@ -3942,41 +3892,40 @@
           35,
           29,
           30,
-          30
+          30,
+          34
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "alert": "spike",
-        "avgTop5": 9.6,
+        "avgTop5": 10.0,
         "buyOrders": 3,
-        "change24h": 2,
-        "change24hPct": 25,
+        "change24h": 0,
+        "change24hPct": 0,
         "change7d": 0,
         "change7dPct": 0,
         "ducats": 150,
         "ducatsPerPlat": 15.0,
         "high5BuyPlat": [
-          9,
           8,
-          3
+          8,
+          7
         ],
         "low5SellPlat": [
-          8,
+          10,
           10,
           10,
           10,
           10
         ],
-        "maxBuyPlat": 9,
+        "maxBuyPlat": 8,
         "median": 10,
-        "minSellPlat": 8,
+        "minSellPlat": 10,
         "nom": "Orthos Prime Set",
         "rang": null,
-        "sellOrders": 45,
+        "sellOrders": 31,
         "slug": "orthos_prime_set",
         "spark": [
-          9,
           10,
           10,
           10,
@@ -3989,40 +3938,39 @@
           10,
           9,
           8,
+          10,
           10
         ],
-        "trend": "up"
+        "trend": "flat"
       },
       {
-        "avgTop5": 31.2,
-        "buyOrders": 3,
-        "change24h": -3,
-        "change24hPct": -9,
-        "change7d": -2,
-        "change7dPct": -6,
+        "avgTop5": 32.6,
+        "buyOrders": 2,
+        "change24h": 2,
+        "change24hPct": 6,
+        "change7d": 4,
+        "change7dPct": 13,
         "ducats": 75,
-        "ducatsPerPlat": 2.34,
+        "ducatsPerPlat": 2.21,
         "high5BuyPlat": [
-          8,
-          8,
-          8
+          22,
+          10
         ],
         "low5SellPlat": [
-          25,
           30,
-          32,
+          30,
+          34,
           34,
           35
         ],
-        "maxBuyPlat": 8,
-        "median": 32,
-        "minSellPlat": 25,
+        "maxBuyPlat": 22,
+        "median": 34,
+        "minSellPlat": 30,
         "nom": "Reaper Prime Set",
         "rang": null,
-        "sellOrders": 19,
+        "sellOrders": 23,
         "slug": "reaper_prime_set",
         "spark": [
-          35,
           34,
           34,
           40,
@@ -4035,37 +3983,38 @@
           30,
           32,
           35,
-          32
+          32,
+          34
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "alert": "drop",
-        "avgTop5": 24.2,
-        "buyOrders": 0,
-        "change24h": -5,
-        "change24hPct": -17,
-        "change7d": -6,
-        "change7dPct": -20,
+        "avgTop5": 23.8,
+        "buyOrders": 1,
+        "change24h": 1,
+        "change24hPct": 4,
+        "change7d": -5,
+        "change7dPct": -17,
         "ducats": 170,
-        "ducatsPerPlat": 7.08,
-        "high5BuyPlat": [],
+        "ducatsPerPlat": 6.8,
+        "high5BuyPlat": [
+          15
+        ],
         "low5SellPlat": [
-          23,
+          20,
           24,
-          24,
+          25,
           25,
           25
         ],
-        "maxBuyPlat": null,
-        "median": 24,
-        "minSellPlat": 23,
+        "maxBuyPlat": 15,
+        "median": 25,
+        "minSellPlat": 20,
         "nom": "Scindo Prime Set",
         "rang": null,
-        "sellOrders": 37,
+        "sellOrders": 33,
         "slug": "scindo_prime_set",
         "spark": [
-          30,
           29,
           30,
           30,
@@ -4078,39 +4027,39 @@
           30,
           28,
           29,
-          24
+          24,
+          25
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 42.4,
-        "buyOrders": 6,
-        "change24h": 2,
-        "change24hPct": 5,
-        "change7d": 2,
-        "change7dPct": 5,
+        "avgTop5": 39.0,
+        "buyOrders": 4,
+        "change24h": -2,
+        "change24hPct": -5,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 145,
-        "ducatsPerPlat": 3.45,
+        "ducatsPerPlat": 3.62,
         "high5BuyPlat": [
           25,
           25,
           25,
-          23,
           20
         ],
         "low5SellPlat": [
+          35,
           40,
           40,
-          42,
-          45,
-          45
+          40,
+          40
         ],
         "maxBuyPlat": 25,
-        "median": 42,
-        "minSellPlat": 40,
+        "median": 40,
+        "minSellPlat": 35,
         "nom": "Fragor Prime Set",
         "rang": null,
-        "sellOrders": 17,
+        "sellOrders": 23,
         "slug": "fragor_prime_set",
         "spark": [
           40,
@@ -4120,44 +4069,41 @@
           40,
           40,
           40,
-          40,
           43,
           45,
           40,
           40,
           40,
-          42
-        ],
-        "trend": "up"
-      },
-      {
-        "avgTop5": 40.0,
-        "buyOrders": 1,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": -5,
-        "change7dPct": -11,
-        "ducats": 190,
-        "ducatsPerPlat": 4.75,
-        "high5BuyPlat": [
-          15
-        ],
-        "low5SellPlat": [
-          40,
-          40,
-          40,
-          40,
+          42,
           40
         ],
-        "maxBuyPlat": 15,
-        "median": 40,
-        "minSellPlat": 40,
+        "trend": "down"
+      },
+      {
+        "avgTop5": 44.4,
+        "buyOrders": 0,
+        "change24h": 4,
+        "change24hPct": 10,
+        "change7d": 0,
+        "change7dPct": 0,
+        "ducats": 190,
+        "ducatsPerPlat": 4.32,
+        "high5BuyPlat": [],
+        "low5SellPlat": [
+          44,
+          44,
+          44,
+          45,
+          45
+        ],
+        "maxBuyPlat": null,
+        "median": 44,
+        "minSellPlat": 44,
         "nom": "Nikana Prime Set",
         "rang": null,
-        "sellOrders": 44,
+        "sellOrders": 33,
         "slug": "nikana_prime_set",
         "spark": [
-          43,
           43,
           42,
           40,
@@ -4170,42 +4116,42 @@
           45,
           40,
           40,
-          40
+          40,
+          44
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "avgTop5": 86.6,
-        "buyOrders": 7,
-        "change24h": -4,
-        "change24hPct": -4,
-        "change7d": -5,
-        "change7dPct": -6,
+        "avgTop5": 89.8,
+        "buyOrders": 8,
+        "change24h": 5,
+        "change24hPct": 6,
+        "change7d": 1,
+        "change7dPct": 1,
         "ducats": 305,
-        "ducatsPerPlat": 3.59,
+        "ducatsPerPlat": 3.39,
         "high5BuyPlat": [
           75,
           70,
+          70,
           60,
-          60,
-          56
+          50
         ],
         "low5SellPlat": [
-          84,
-          85,
-          85,
           89,
+          90,
+          90,
+          90,
           90
         ],
         "maxBuyPlat": 75,
-        "median": 85,
-        "minSellPlat": 84,
+        "median": 90,
+        "minSellPlat": 89,
         "nom": "Dual Kamas Prime Set",
         "rang": null,
-        "sellOrders": 21,
+        "sellOrders": 18,
         "slug": "dual_kamas_prime_set",
         "spark": [
-          90,
           100,
           100,
           90,
@@ -4218,39 +4164,42 @@
           90,
           89,
           89,
-          85
+          85,
+          90
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 59.6,
-        "buyOrders": 2,
-        "change24h": -10,
-        "change24hPct": -14,
-        "change7d": -8,
-        "change7dPct": -12,
+        "avgTop5": 61.8,
+        "buyOrders": 8,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": 1,
+        "change7dPct": 2,
         "ducats": 160,
         "ducatsPerPlat": 2.67,
         "high5BuyPlat": [
           41,
-          20
+          38,
+          37,
+          33,
+          31
         ],
         "low5SellPlat": [
-          58,
-          59,
           60,
           60,
-          61
+          60,
+          64,
+          65
         ],
         "maxBuyPlat": 41,
         "median": 60,
-        "minSellPlat": 58,
+        "minSellPlat": 60,
         "nom": "Galatine Prime Set",
         "rang": null,
-        "sellOrders": 9,
+        "sellOrders": 21,
         "slug": "galatine_prime_set",
         "spark": [
-          60,
           59,
           60,
           60,
@@ -4263,42 +4212,42 @@
           60,
           59,
           70,
+          60,
           60
         ],
-        "trend": "down"
+        "trend": "flat"
       },
       {
-        "avgTop5": 85.2,
-        "buyOrders": 6,
-        "change24h": -1,
-        "change24hPct": -1,
-        "change7d": -5,
-        "change7dPct": -6,
+        "avgTop5": 87.0,
+        "buyOrders": 5,
+        "change24h": 4,
+        "change24hPct": 5,
+        "change7d": 5,
+        "change7dPct": 6,
         "ducats": 160,
-        "ducatsPerPlat": 1.9,
+        "ducatsPerPlat": 1.82,
         "high5BuyPlat": [
-          70,
-          61,
+          75,
           60,
-          36,
-          27
+          50,
+          50,
+          20
         ],
         "low5SellPlat": [
           80,
-          84,
-          84,
           88,
+          88,
+          89,
           90
         ],
-        "maxBuyPlat": 70,
-        "median": 84,
+        "maxBuyPlat": 75,
+        "median": 88,
         "minSellPlat": 80,
         "nom": "Destreza Prime Set",
         "rang": null,
-        "sellOrders": 28,
+        "sellOrders": 20,
         "slug": "destreza_prime_set",
         "spark": [
-          89,
           90,
           89,
           85,
@@ -4311,42 +4260,42 @@
           89,
           78,
           85,
-          84
+          84,
+          88
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 110.6,
-        "buyOrders": 9,
-        "change24h": 2,
-        "change24hPct": 2,
-        "change7d": 0,
-        "change7dPct": 0,
+        "avgTop5": 115.4,
+        "buyOrders": 5,
+        "change24h": 10,
+        "change24hPct": 9,
+        "change7d": 20,
+        "change7dPct": 20,
         "ducats": 305,
-        "ducatsPerPlat": 2.77,
+        "ducatsPerPlat": 2.54,
         "high5BuyPlat": [
-          84,
-          84,
-          84,
-          80,
-          73
+          91,
+          91,
+          75,
+          70,
+          20
         ],
         "low5SellPlat": [
-          98,
-          110,
-          110,
-          115,
+          108,
+          109,
+          120,
+          120,
           120
         ],
-        "maxBuyPlat": 84,
-        "median": 110,
-        "minSellPlat": 98,
+        "maxBuyPlat": 91,
+        "median": 120,
+        "minSellPlat": 108,
         "nom": "Kronen Prime Set",
         "rang": null,
         "sellOrders": 12,
         "slug": "kronen_prime_set",
         "spark": [
-          110,
           110,
           109,
           100,
@@ -4359,42 +4308,41 @@
           115,
           109,
           108,
-          110
+          110,
+          120
         ],
         "trend": "up"
       },
       {
-        "avgTop5": 59.4,
-        "buyOrders": 5,
-        "change24h": 2,
-        "change24hPct": 3,
-        "change7d": 0,
-        "change7dPct": 0,
+        "avgTop5": 63.8,
+        "buyOrders": 4,
+        "change24h": 5,
+        "change24hPct": 8,
+        "change7d": 5,
+        "change7dPct": 8,
         "ducats": 275,
-        "ducatsPerPlat": 4.58,
+        "ducatsPerPlat": 4.23,
         "high5BuyPlat": [
           45,
-          43,
-          42,
-          41,
+          44,
+          37,
           30
         ],
         "low5SellPlat": [
-          58,
-          59,
+          55,
           60,
-          60,
-          60
+          65,
+          69,
+          70
         ],
         "maxBuyPlat": 45,
-        "median": 60,
-        "minSellPlat": 58,
+        "median": 65,
+        "minSellPlat": 55,
         "nom": "Venka Prime Set",
         "rang": null,
-        "sellOrders": 20,
+        "sellOrders": 15,
         "slug": "venka_prime_set",
         "spark": [
-          60,
           60,
           60,
           65,
@@ -4407,42 +4355,39 @@
           64,
           58,
           58,
-          60
+          60,
+          65
         ],
         "trend": "up"
       },
       {
-        "avgTop5": 67.4,
-        "buyOrders": 8,
-        "change24h": 5,
-        "change24hPct": 8,
-        "change7d": -1,
-        "change7dPct": -1,
+        "avgTop5": 63.8,
+        "buyOrders": 2,
+        "change24h": -9,
+        "change24hPct": -13,
+        "change7d": -10,
+        "change7dPct": -14,
         "ducats": 305,
-        "ducatsPerPlat": 4.42,
+        "ducatsPerPlat": 5.08,
         "high5BuyPlat": [
-          51,
           50,
-          50,
-          50,
-          50
+          45
         ],
         "low5SellPlat": [
-          59,
+          60,
+          60,
+          60,
           69,
-          69,
-          70,
           70
         ],
-        "maxBuyPlat": 51,
-        "median": 69,
-        "minSellPlat": 59,
+        "maxBuyPlat": 50,
+        "median": 60,
+        "minSellPlat": 60,
         "nom": "Nami Skyla Prime Set",
         "rang": null,
-        "sellOrders": 26,
+        "sellOrders": 21,
         "slug": "nami_skyla_prime_set",
         "spark": [
-          80,
           75,
           70,
           74,
@@ -4455,42 +4400,42 @@
           75,
           65,
           64,
-          69
+          69,
+          60
         ],
-        "trend": "up"
+        "trend": "down"
       },
       {
-        "avgTop5": 42.8,
-        "buyOrders": 5,
-        "change24h": -1,
-        "change24hPct": -2,
-        "change7d": -1,
-        "change7dPct": -2,
+        "avgTop5": 43.2,
+        "buyOrders": 6,
+        "change24h": 1,
+        "change24hPct": 2,
+        "change7d": 4,
+        "change7dPct": 10,
         "ducats": 160,
-        "ducatsPerPlat": 3.72,
+        "ducatsPerPlat": 3.64,
         "high5BuyPlat": [
-          25,
-          25,
-          25,
-          25,
-          22
+          26,
+          26,
+          24,
+          22,
+          21
         ],
         "low5SellPlat": [
-          40,
-          42,
+          39,
           43,
           44,
+          45,
           45
         ],
-        "maxBuyPlat": 25,
-        "median": 43,
-        "minSellPlat": 40,
+        "maxBuyPlat": 26,
+        "median": 44,
+        "minSellPlat": 39,
         "nom": "Redeemer Prime Set",
         "rang": null,
-        "sellOrders": 37,
+        "sellOrders": 17,
         "slug": "redeemer_prime_set",
         "spark": [
-          50,
           50,
           49,
           50,
@@ -4503,40 +4448,38 @@
           40,
           40,
           44,
-          43
+          43,
+          44
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 35.2,
-        "buyOrders": 3,
-        "change24h": -2,
-        "change24hPct": -5,
-        "change7d": -2,
-        "change7dPct": -5,
+        "avgTop5": 37.6,
+        "buyOrders": 1,
+        "change24h": 1,
+        "change24hPct": 3,
+        "change7d": -1,
+        "change7dPct": -2,
         "ducats": 160,
-        "ducatsPerPlat": 4.21,
+        "ducatsPerPlat": 4.1,
         "high5BuyPlat": [
-          20,
-          16,
-          15
+          20
         ],
         "low5SellPlat": [
           30,
-          30,
-          38,
           39,
-          39
+          39,
+          40,
+          40
         ],
         "maxBuyPlat": 20,
-        "median": 38,
+        "median": 39,
         "minSellPlat": 30,
         "nom": "Gram Prime Set",
         "rang": null,
-        "sellOrders": 32,
+        "sellOrders": 27,
         "slug": "gram_prime_set",
         "spark": [
-          40,
           39,
           39,
           40,
@@ -4549,39 +4492,42 @@
           40,
           40,
           40,
-          38
+          38,
+          39
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 70.0,
-        "buyOrders": 2,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": 0,
-        "change7dPct": 0,
+        "avgTop5": 75.0,
+        "buyOrders": 7,
+        "change24h": 5,
+        "change24hPct": 7,
+        "change7d": 8,
+        "change7dPct": 12,
         "ducats": 205,
-        "ducatsPerPlat": 2.93,
+        "ducatsPerPlat": 2.73,
         "high5BuyPlat": [
+          50,
           45,
-          25
+          42,
+          35,
+          33
         ],
         "low5SellPlat": [
           70,
           70,
-          70,
-          70,
-          70
+          75,
+          80,
+          80
         ],
-        "maxBuyPlat": 45,
-        "median": 70,
+        "maxBuyPlat": 50,
+        "median": 75,
         "minSellPlat": 70,
         "nom": "Tipedo Prime Set",
         "rang": null,
-        "sellOrders": 18,
+        "sellOrders": 13,
         "slug": "tipedo_prime_set",
         "spark": [
-          70,
           75,
           70,
           68,
@@ -4594,42 +4540,41 @@
           70,
           69,
           70,
-          70
+          70,
+          75
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "avgTop5": 58.0,
-        "buyOrders": 6,
-        "change24h": -1,
-        "change24hPct": -2,
-        "change7d": -1,
-        "change7dPct": -2,
+        "avgTop5": 58.8,
+        "buyOrders": 4,
+        "change24h": 1,
+        "change24hPct": 2,
+        "change7d": 5,
+        "change7dPct": 9,
         "ducats": 175,
-        "ducatsPerPlat": 2.97,
+        "ducatsPerPlat": 2.92,
         "high5BuyPlat": [
           40,
           40,
-          30,
-          20,
+          32,
           20
         ],
         "low5SellPlat": [
           55,
-          58,
           59,
-          59,
-          59
+          60,
+          60,
+          60
         ],
         "maxBuyPlat": 40,
-        "median": 59,
+        "median": 60,
         "minSellPlat": 55,
         "nom": "Guandao Prime Set",
         "rang": null,
-        "sellOrders": 24,
+        "sellOrders": 18,
         "slug": "guandao_prime_set",
         "spark": [
-          59,
           60,
           56,
           60,
@@ -4642,42 +4587,42 @@
           59,
           55,
           60,
-          59
+          59,
+          60
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 46.8,
-        "buyOrders": 8,
-        "change24h": -4,
-        "change24hPct": -8,
-        "change7d": -5,
-        "change7dPct": -10,
+        "avgTop5": 50.8,
+        "buyOrders": 6,
+        "change24h": 5,
+        "change24hPct": 11,
+        "change7d": 0,
+        "change7dPct": 0,
         "ducats": 235,
-        "ducatsPerPlat": 5.22,
+        "ducatsPerPlat": 4.7,
         "high5BuyPlat": [
-          31,
-          31,
-          31,
           30,
-          30
+          30,
+          30,
+          25,
+          20
         ],
         "low5SellPlat": [
-          45,
-          45,
-          45,
           49,
-          50
+          50,
+          50,
+          50,
+          55
         ],
-        "maxBuyPlat": 31,
-        "median": 45,
-        "minSellPlat": 45,
+        "maxBuyPlat": 30,
+        "median": 50,
+        "minSellPlat": 49,
         "nom": "Glaive Prime Set",
         "rang": null,
-        "sellOrders": 29,
+        "sellOrders": 26,
         "slug": "glaive_prime_set",
         "spark": [
-          64,
           60,
           63,
           65,
@@ -4690,43 +4635,43 @@
           55,
           45,
           49,
-          45
+          45,
+          50
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 114.0,
-        "buyOrders": 7,
-        "change24h": -5,
-        "change24hPct": -4,
-        "change7d": -25,
-        "change7dPct": -18,
+        "avgTop5": 133.6,
+        "buyOrders": 6,
+        "change24h": 15,
+        "change24hPct": 13,
+        "change7d": -10,
+        "change7dPct": -7,
         "high5BuyPlat": [
-          66,
-          66,
-          60,
-          60,
-          45
+          100,
+          100,
+          100,
+          100,
+          80
         ],
         "low5SellPlat": [
-          108,
-          113,
-          115,
-          115,
-          119
+          128,
+          130,
+          130,
+          140,
+          140
         ],
-        "maxBuyPlat": 66,
-        "median": 115,
-        "minSellPlat": 108,
+        "maxBuyPlat": 100,
+        "median": 130,
+        "minSellPlat": 128,
         "nom": "Arcane Energize",
         "nomFr": "Arcane Énergétique",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "max",
-        "sellOrders": 60,
+        "sellOrders": 49,
         "slug": "arcane_energize",
         "spark": [
-          150,
           140,
           140,
           145,
@@ -4739,43 +4684,42 @@
           130,
           130,
           120,
-          115
+          115,
+          130
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 84.6,
-        "buyOrders": 6,
-        "change24h": -5,
-        "change24hPct": -6,
-        "change7d": -34,
-        "change7dPct": -29,
+        "alert": "spike",
+        "avgTop5": 102.0,
+        "buyOrders": 3,
+        "change24h": 15,
+        "change24hPct": 18,
+        "change7d": 0,
+        "change7dPct": 0,
         "high5BuyPlat": [
           50,
           50,
-          46,
-          46,
-          25
+          50
         ],
         "low5SellPlat": [
-          79,
-          80,
-          85,
-          85,
-          94
+          100,
+          100,
+          100,
+          100,
+          110
         ],
         "maxBuyPlat": 50,
-        "median": 85,
-        "minSellPlat": 79,
+        "median": 100,
+        "minSellPlat": 100,
         "nom": "Arcane Grace",
         "nomFr": "Arcane Grâce",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "max",
-        "sellOrders": 30,
+        "sellOrders": 18,
         "slug": "arcane_grace",
         "spark": [
-          135,
           99,
           120,
           100,
@@ -4788,41 +4732,39 @@
           81,
           90,
           90,
-          85
+          85,
+          100
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "alert": "drop",
-        "avgTop5": 41.6,
-        "buyOrders": 2,
-        "change24h": -9,
-        "change24hPct": -18,
-        "change7d": -10,
-        "change7dPct": -20,
+        "avgTop5": 44.4,
+        "buyOrders": 1,
+        "change24h": 5,
+        "change24hPct": 12,
+        "change7d": -5,
+        "change7dPct": -10,
         "high5BuyPlat": [
-          20,
-          20
+          30
         ],
         "low5SellPlat": [
-          39,
-          40,
-          40,
-          44,
+          42,
+          45,
+          45,
+          45,
           45
         ],
-        "maxBuyPlat": 20,
-        "median": 40,
-        "minSellPlat": 39,
+        "maxBuyPlat": 30,
+        "median": 45,
+        "minSellPlat": 42,
         "nom": "Arcane Guardian",
         "nomFr": "Arcane Gardien",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "max",
-        "sellOrders": 35,
+        "sellOrders": 25,
         "slug": "arcane_guardian",
         "spark": [
-          47,
           42,
           45,
           50,
@@ -4835,42 +4777,43 @@
           45,
           49,
           49,
-          40
+          40,
+          45
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 103.8,
-        "buyOrders": 4,
-        "change24h": -14,
-        "change24hPct": -12,
-        "change7d": -35,
-        "change7dPct": -25,
+        "avgTop5": 119.8,
+        "buyOrders": 7,
+        "change24h": 15,
+        "change24hPct": 14,
+        "change7d": -30,
+        "change7dPct": -20,
         "high5BuyPlat": [
-          55,
-          55,
-          26,
-          25
+          95,
+          95,
+          95,
+          70,
+          60
         ],
         "low5SellPlat": [
-          100,
-          100,
-          105,
-          106,
-          108
+          119,
+          120,
+          120,
+          120,
+          120
         ],
-        "maxBuyPlat": 55,
-        "median": 105,
-        "minSellPlat": 100,
+        "maxBuyPlat": 95,
+        "median": 120,
+        "minSellPlat": 119,
         "nom": "Melee Duplicate",
         "nomFr": "Duplication de Mêlée",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "max",
-        "sellOrders": 43,
+        "sellOrders": 25,
         "slug": "melee_duplicate",
         "spark": [
-          139,
           125,
           120,
           125,
@@ -4883,43 +4826,44 @@
           150,
           110,
           119,
-          105
+          105,
+          120
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 214.0,
-        "buyOrders": 17,
-        "change24h": -20,
-        "change24hPct": -9,
-        "change7d": -10,
-        "change7dPct": -5,
+        "alert": "spike",
+        "avgTop5": 253.0,
+        "buyOrders": 13,
+        "change24h": 40,
+        "change24hPct": 19,
+        "change7d": 10,
+        "change7dPct": 4,
         "high5BuyPlat": [
-          190,
-          190,
-          190,
-          187,
-          180
+          186,
+          186,
+          186,
+          186,
+          182
         ],
         "low5SellPlat": [
-          200,
-          210,
-          210,
-          210,
-          240
+          240,
+          240,
+          250,
+          265,
+          270
         ],
-        "maxBuyPlat": 190,
-        "median": 210,
-        "minSellPlat": 200,
+        "maxBuyPlat": 186,
+        "median": 250,
+        "minSellPlat": 240,
         "nom": "Arcane Steadfast",
         "nomFr": "Arcane Inébranlable",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "max",
-        "sellOrders": 20,
+        "sellOrders": 11,
         "slug": "arcane_steadfast",
         "spark": [
-          210,
           200,
           250,
           200,
@@ -4932,43 +4876,44 @@
           280,
           259,
           230,
-          210
+          210,
+          250
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 107.8,
+        "alert": "spike",
+        "avgTop5": 119.6,
         "buyOrders": 5,
-        "change24h": 5,
-        "change24hPct": 5,
-        "change7d": 10,
-        "change7dPct": 11,
+        "change24h": 20,
+        "change24hPct": 20,
+        "change7d": 20,
+        "change7dPct": 20,
         "high5BuyPlat": [
-          65,
+          56,
           55,
           55,
           50,
-          45
+          42
         ],
         "low5SellPlat": [
-          97,
-          98,
-          100,
+          95,
+          109,
           120,
-          124
+          124,
+          150
         ],
-        "maxBuyPlat": 65,
-        "median": 100,
-        "minSellPlat": 97,
+        "maxBuyPlat": 56,
+        "median": 120,
+        "minSellPlat": 95,
         "nom": "Magus Repair",
         "nomFr": "Magus Réparation",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "max",
-        "sellOrders": 10,
+        "sellOrders": 5,
         "slug": "magus_repair",
         "spark": [
-          90,
           85,
           85,
           90,
@@ -4981,42 +4926,43 @@
           90,
           90,
           95,
-          100
+          100,
+          120
         ],
         "trend": "up"
       },
       {
-        "avgTop5": 77.8,
-        "buyOrders": 4,
-        "change24h": 3,
-        "change24hPct": 4,
-        "change7d": -5,
-        "change7dPct": -6,
+        "avgTop5": 81.0,
+        "buyOrders": 6,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": 2,
+        "change7dPct": 3,
         "high5BuyPlat": [
-          60,
+          58,
           57,
-          50,
+          56,
+          51,
           40
         ],
         "low5SellPlat": [
-          69,
           80,
           80,
           80,
-          80
+          80,
+          85
         ],
-        "maxBuyPlat": 60,
+        "maxBuyPlat": 58,
         "median": 80,
-        "minSellPlat": 69,
+        "minSellPlat": 80,
         "nom": "Magus Lockdown",
         "nomFr": "Magus Confinement",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "max",
-        "sellOrders": 28,
+        "sellOrders": 13,
         "slug": "magus_lockdown",
         "spark": [
-          80,
           80,
           80,
           80,
@@ -5029,43 +4975,43 @@
           90,
           79,
           77,
+          80,
           80
         ],
-        "trend": "up"
+        "trend": "flat"
       },
       {
-        "avgTop5": 145.2,
-        "buyOrders": 10,
-        "change24h": -1,
-        "change24hPct": -1,
-        "change7d": -1,
-        "change7dPct": -1,
+        "avgTop5": 150.0,
+        "buyOrders": 13,
+        "change24h": 1,
+        "change24hPct": 1,
+        "change7d": 0,
+        "change7dPct": 0,
         "high5BuyPlat": [
-          122,
-          122,
-          122,
-          122,
-          106
+          123,
+          123,
+          123,
+          123,
+          123
         ],
         "low5SellPlat": [
-          138,
-          139,
-          149,
+          150,
+          150,
+          150,
           150,
           150
         ],
-        "maxBuyPlat": 122,
-        "median": 149,
-        "minSellPlat": 138,
+        "maxBuyPlat": 123,
+        "median": 150,
+        "minSellPlat": 150,
         "nom": "Arcane Aegis",
         "nomFr": "Arcane Égide",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "max",
-        "sellOrders": 36,
+        "sellOrders": 31,
         "slug": "arcane_aegis",
         "spark": [
-          158,
           155,
           153,
           140,
@@ -5078,43 +5024,43 @@
           150,
           150,
           150,
-          149
+          149,
+          150
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 167.6,
-        "buyOrders": 12,
-        "change24h": 10,
-        "change24hPct": 6,
-        "change7d": -5,
-        "change7dPct": -3,
+        "avgTop5": 174.2,
+        "buyOrders": 10,
+        "change24h": 4,
+        "change24hPct": 2,
+        "change7d": -26,
+        "change7dPct": -13,
         "high5BuyPlat": [
-          144,
-          144,
-          144,
-          144,
-          143
+          147,
+          147,
+          146,
+          145,
+          145
         ],
         "low5SellPlat": [
-          159,
-          169,
-          170,
-          170,
-          170
+          173,
+          174,
+          174,
+          175,
+          175
         ],
-        "maxBuyPlat": 144,
-        "median": 170,
-        "minSellPlat": 159,
+        "maxBuyPlat": 147,
+        "median": 174,
+        "minSellPlat": 173,
         "nom": "Arcane Velocity",
         "nomFr": "Arcane Vélocité",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "max",
-        "sellOrders": 37,
+        "sellOrders": 26,
         "slug": "arcane_velocity",
         "spark": [
-          200,
           180,
           185,
           180,
@@ -5127,44 +5073,39 @@
           185,
           170,
           160,
-          170
+          170,
+          174
         ],
         "trend": "up"
       },
       {
-        "alert": "drop",
-        "avgTop5": 20.0,
-        "buyOrders": 7,
-        "change24h": -5,
-        "change24hPct": -20,
+        "avgTop5": 19.8,
+        "buyOrders": 1,
+        "change24h": 0,
+        "change24hPct": 0,
         "change7d": 0,
         "change7dPct": 0,
         "high5BuyPlat": [
-          16,
-          15,
-          14,
-          12,
           12
         ],
         "low5SellPlat": [
-          20,
+          19,
           20,
           20,
           20,
           20
         ],
-        "maxBuyPlat": 16,
+        "maxBuyPlat": 12,
         "median": 20,
-        "minSellPlat": 20,
+        "minSellPlat": 19,
         "nom": "Molt Vigor",
         "nomFr": "Vigueur de Mue",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "max",
-        "sellOrders": 43,
+        "sellOrders": 33,
         "slug": "molt_vigor",
         "spark": [
-          24,
           20,
           20,
           22,
@@ -5177,43 +5118,42 @@
           20,
           20,
           25,
+          20,
           20
         ],
-        "trend": "down"
+        "trend": "flat"
       },
       {
-        "avgTop5": 75.6,
-        "buyOrders": 5,
-        "change24h": -10,
-        "change24hPct": -12,
-        "change7d": -15,
-        "change7dPct": -17,
+        "alert": "spike",
+        "avgTop5": 85.0,
+        "buyOrders": 3,
+        "change24h": 15,
+        "change24hPct": 20,
+        "change7d": 1,
+        "change7dPct": 1,
         "high5BuyPlat": [
           65,
-          56,
-          55,
-          38,
-          30
+          65,
+          36
         ],
         "low5SellPlat": [
           70,
-          73,
-          75,
-          75,
-          85
+          85,
+          90,
+          90,
+          90
         ],
         "maxBuyPlat": 65,
-        "median": 75,
+        "median": 90,
         "minSellPlat": 70,
         "nom": "Arcane Avenger",
         "nomFr": "Arcane Vengeance",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "max",
-        "sellOrders": 34,
+        "sellOrders": 37,
         "slug": "arcane_avenger",
         "spark": [
-          95,
           94,
           100,
           85,
@@ -5226,44 +5166,41 @@
           100,
           85,
           85,
-          75
+          75,
+          90
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "alert": "drop",
-        "avgTop5": 28.4,
-        "buyOrders": 5,
-        "change24h": -10,
-        "change24hPct": -25,
-        "change7d": 6,
-        "change7dPct": 25,
+        "avgTop5": 35.0,
+        "buyOrders": 3,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": 0,
+        "change7dPct": 0,
         "high5BuyPlat": [
-          5,
-          5,
-          5,
-          5,
-          5
+          12,
+          12,
+          10
         ],
         "low5SellPlat": [
-          20,
-          25,
           30,
           30,
-          37
+          30,
+          40,
+          45
         ],
-        "maxBuyPlat": 5,
+        "maxBuyPlat": 12,
         "median": 30,
-        "minSellPlat": 20,
+        "minSellPlat": 30,
         "nom": "Arcane Blessing",
         "nomFr": "Arcane Bénédiction",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "max",
-        "sellOrders": 18,
+        "sellOrders": 9,
         "slug": "arcane_blessing",
         "spark": [
-          30,
           30,
           25,
           26,
@@ -5276,44 +5213,44 @@
           25,
           30,
           40,
+          30,
           30
         ],
-        "trend": "down"
+        "trend": "flat"
       },
       {
-        "alert": "drop",
-        "avgTop5": 76.0,
+        "alert": "spike",
+        "avgTop5": 92.0,
         "buyOrders": 5,
-        "change24h": -15,
-        "change24hPct": -17,
-        "change7d": -5,
-        "change7dPct": -6,
+        "change24h": 20,
+        "change24hPct": 27,
+        "change7d": 21,
+        "change7dPct": 28,
         "high5BuyPlat": [
-          55,
-          55,
-          50,
-          48,
-          45
+          41,
+          41,
+          36,
+          36,
+          30
         ],
         "low5SellPlat": [
-          72,
-          73,
-          75,
           80,
-          80
+          90,
+          95,
+          95,
+          100
         ],
-        "maxBuyPlat": 55,
-        "median": 75,
-        "minSellPlat": 72,
+        "maxBuyPlat": 41,
+        "median": 95,
+        "minSellPlat": 80,
         "nom": "Primed Continuity",
         "nomFr": "Continuité Accrue",
         "rang": 10,
         "rangMax": 10,
         "rangRegle": "max",
-        "sellOrders": 65,
+        "sellOrders": 42,
         "slug": "primed_continuity",
         "spark": [
-          70,
           75,
           75,
           70,
@@ -5326,43 +5263,43 @@
           100,
           90,
           90,
-          75
+          75,
+          95
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 78.0,
+        "avgTop5": 82.8,
         "buyOrders": 6,
-        "change24h": -5,
-        "change24hPct": -6,
-        "change7d": -20,
-        "change7dPct": -21,
+        "change24h": 5,
+        "change24hPct": 7,
+        "change7d": -10,
+        "change7dPct": -11,
         "high5BuyPlat": [
-          60,
-          50,
-          45,
-          45,
+          36,
+          36,
+          36,
+          36,
           35
         ],
         "low5SellPlat": [
-          70,
-          75,
-          75,
           80,
-          90
+          80,
+          80,
+          85,
+          89
         ],
-        "maxBuyPlat": 60,
-        "median": 75,
-        "minSellPlat": 70,
+        "maxBuyPlat": 36,
+        "median": 80,
+        "minSellPlat": 80,
         "nom": "Primed Flow",
         "nomFr": "Flux Accru",
         "rang": 10,
         "rangMax": 10,
         "rangRegle": "max",
-        "sellOrders": 56,
+        "sellOrders": 41,
         "slug": "primed_flow",
         "spark": [
-          70,
           89,
           80,
           90,
@@ -5375,43 +5312,43 @@
           90,
           85,
           80,
-          75
-        ],
-        "trend": "down"
-      },
-      {
-        "avgTop5": 76.8,
-        "buyOrders": 7,
-        "change24h": -1,
-        "change24hPct": -1,
-        "change7d": 0,
-        "change7dPct": 0,
-        "high5BuyPlat": [
-          53,
-          53,
-          50,
-          45,
-          45
-        ],
-        "low5SellPlat": [
-          70,
           75,
-          79,
-          80,
           80
         ],
-        "maxBuyPlat": 53,
-        "median": 79,
-        "minSellPlat": 70,
+        "trend": "up"
+      },
+      {
+        "avgTop5": 84.0,
+        "buyOrders": 9,
+        "change24h": 1,
+        "change24hPct": 1,
+        "change7d": 10,
+        "change7dPct": 14,
+        "high5BuyPlat": [
+          55,
+          55,
+          55,
+          55,
+          50
+        ],
+        "low5SellPlat": [
+          80,
+          80,
+          80,
+          90,
+          90
+        ],
+        "maxBuyPlat": 55,
+        "median": 80,
+        "minSellPlat": 80,
         "nom": "Primed Pressure Point",
         "nomFr": "Point de Pression Accru",
         "rang": 10,
         "rangMax": 10,
         "rangRegle": "max",
-        "sellOrders": 55,
+        "sellOrders": 44,
         "slug": "primed_pressure_point",
         "spark": [
-          80,
           69,
           75,
           75,
@@ -5424,32 +5361,33 @@
           90,
           75,
           80,
-          79
+          79,
+          80
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 99.8,
-        "buyOrders": 5,
+        "avgTop5": 99.6,
+        "buyOrders": 7,
         "change24h": 0,
         "change24hPct": 0,
-        "change7d": 1,
-        "change7dPct": 1,
+        "change7d": 0,
+        "change7dPct": 0,
         "high5BuyPlat": [
+          61,
+          61,
+          61,
           60,
-          60,
-          55,
-          55,
-          45
+          55
         ],
         "low5SellPlat": [
           90,
-          100,
+          99,
           100,
           100,
           109
         ],
-        "maxBuyPlat": 60,
+        "maxBuyPlat": 61,
         "median": 100,
         "minSellPlat": 90,
         "nom": "Primed Reach",
@@ -5457,10 +5395,9 @@
         "rang": 10,
         "rangMax": 10,
         "rangRegle": "max",
-        "sellOrders": 34,
+        "sellOrders": 27,
         "slug": "primed_reach",
         "spark": [
-          100,
           100,
           120,
           110,
@@ -5473,43 +5410,43 @@
           100,
           100,
           100,
+          100,
           100
         ],
         "trend": "flat"
       },
       {
-        "avgTop5": 96.8,
-        "buyOrders": 5,
-        "change24h": 1,
-        "change24hPct": 1,
-        "change7d": -9,
-        "change7dPct": -8,
+        "avgTop5": 98.6,
+        "buyOrders": 6,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": 4,
+        "change7dPct": 4,
         "high5BuyPlat": [
-          70,
-          55,
-          45,
-          45,
-          38
+          50,
+          50,
+          50,
+          50,
+          45
         ],
         "low5SellPlat": [
-          90,
-          94,
+          95,
+          98,
           100,
           100,
           100
         ],
-        "maxBuyPlat": 70,
+        "maxBuyPlat": 50,
         "median": 100,
-        "minSellPlat": 90,
+        "minSellPlat": 95,
         "nom": "Primed Animal Instinct",
         "nomFr": "Instinct Animal Accru",
         "rang": 10,
         "rangMax": 10,
         "rangRegle": "max",
-        "sellOrders": 42,
+        "sellOrders": 30,
         "slug": "primed_animal_instinct",
         "spark": [
-          99,
           99,
           100,
           95,
@@ -5522,43 +5459,43 @@
           110,
           90,
           99,
+          100,
           100
         ],
-        "trend": "up"
+        "trend": "flat"
       },
       {
-        "avgTop5": 64.8,
-        "buyOrders": 10,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": -11,
-        "change7dPct": -14,
+        "avgTop5": 67.4,
+        "buyOrders": 7,
+        "change24h": -2,
+        "change24hPct": -3,
+        "change7d": -8,
+        "change7dPct": -11,
         "high5BuyPlat": [
           55,
+          55,
+          55,
           51,
-          50,
-          50,
-          45
+          50
         ],
         "low5SellPlat": [
-          50,
           65,
-          69,
+          65,
+          67,
           70,
           70
         ],
         "maxBuyPlat": 55,
-        "median": 69,
-        "minSellPlat": 50,
+        "median": 67,
+        "minSellPlat": 65,
         "nom": "Blind Rage",
         "nomFr": "Colère Aveugle",
         "rang": 10,
         "rangMax": 10,
         "rangRegle": "suivi",
-        "sellOrders": 23,
+        "sellOrders": 18,
         "slug": "blind_rage",
         "spark": [
-          75,
           70,
           75,
           70,
@@ -5571,44 +5508,43 @@
           80,
           74,
           69,
-          69
+          69,
+          67
         ],
-        "trend": "flat"
+        "trend": "down"
       },
       {
-        "alert": "spike",
-        "avgTop5": 77.8,
-        "buyOrders": 12,
-        "change24h": 11,
-        "change24hPct": 16,
-        "change7d": 10,
-        "change7dPct": 14,
+        "avgTop5": 69.8,
+        "buyOrders": 8,
+        "change24h": -10,
+        "change24hPct": -12,
+        "change7d": 5,
+        "change7dPct": 8,
         "high5BuyPlat": [
           52,
           52,
           52,
-          50,
+          52,
           50
         ],
         "low5SellPlat": [
           65,
-          75,
-          80,
-          80,
-          89
+          69,
+          70,
+          70,
+          75
         ],
         "maxBuyPlat": 52,
-        "median": 80,
+        "median": 70,
         "minSellPlat": 65,
         "nom": "Transient Fortitude",
         "nomFr": "Courage Passager",
         "rang": 10,
         "rangMax": 10,
         "rangRegle": "suivi",
-        "sellOrders": 12,
+        "sellOrders": 17,
         "slug": "transient_fortitude",
         "spark": [
-          70,
           70,
           75,
           70,
@@ -5621,43 +5557,44 @@
           70,
           70,
           69,
-          80
+          80,
+          70
         ],
-        "trend": "up"
+        "trend": "down"
       },
       {
-        "avgTop5": 64.4,
-        "buyOrders": 5,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": -4,
-        "change7dPct": -6,
+        "alert": "spike",
+        "avgTop5": 75.4,
+        "buyOrders": 9,
+        "change24h": 10,
+        "change24hPct": 15,
+        "change7d": 10,
+        "change7dPct": 15,
         "high5BuyPlat": [
-          50,
-          50,
-          46,
-          40,
-          35
+          47,
+          47,
+          47,
+          47,
+          47
         ],
         "low5SellPlat": [
-          59,
-          60,
-          65,
-          69,
-          69
+          68,
+          75,
+          75,
+          79,
+          80
         ],
-        "maxBuyPlat": 50,
-        "median": 65,
-        "minSellPlat": 59,
+        "maxBuyPlat": 47,
+        "median": 75,
+        "minSellPlat": 68,
         "nom": "Narrow Minded",
         "nomFr": "Étroit d'Esprit",
         "rang": 10,
         "rangMax": 10,
         "rangRegle": "suivi",
-        "sellOrders": 23,
+        "sellOrders": 17,
         "slug": "narrow_minded",
         "spark": [
-          66,
           75,
           69,
           70,
@@ -5670,42 +5607,42 @@
           69,
           70,
           65,
-          65
+          65,
+          75
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "alert": "drop",
-        "avgTop5": 4.6,
+        "alert": "spike",
+        "avgTop5": 7.2,
         "buyOrders": 1,
-        "change24h": -3,
-        "change24hPct": -38,
-        "change7d": -2,
-        "change7dPct": -29,
+        "change24h": 2,
+        "change24hPct": 40,
+        "change7d": 0,
+        "change7dPct": 0,
         "high5BuyPlat": [
-          4
+          3
         ],
         "low5SellPlat": [
-          4,
-          4,
-          5,
-          5,
-          5
+          6,
+          7,
+          7,
+          8,
+          8
         ],
-        "maxBuyPlat": 4,
-        "median": 5,
-        "minSellPlat": 4,
+        "maxBuyPlat": 3,
+        "median": 7,
+        "minSellPlat": 6,
         "nom": "Fleeting Expertise",
         "nomFr": "Expertise Éphémère",
         "rang": 0,
         "rangMax": 5,
         "rangRegle": "suivi",
-        "sellOrders": 40,
+        "sellOrders": 22,
         "slug": "fleeting_expertise",
         "spark": [
           7,
           7,
-          7,
           6,
           7,
           7,
@@ -5716,43 +5653,41 @@
           7,
           7,
           8,
-          5
+          5,
+          7
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
         "alert": "drop",
-        "avgTop5": 32.0,
-        "buyOrders": 4,
-        "change24h": -19,
-        "change24hPct": -39,
-        "change7d": 10,
-        "change7dPct": 50,
+        "avgTop5": 23.0,
+        "buyOrders": 2,
+        "change24h": -5,
+        "change24hPct": -17,
+        "change7d": -5,
+        "change7dPct": -17,
         "high5BuyPlat": [
-          15,
           10,
-          6,
           6
         ],
         "low5SellPlat": [
-          25,
+          10,
+          20,
           25,
           30,
-          30,
-          50
+          30
         ],
-        "maxBuyPlat": 15,
-        "median": 30,
-        "minSellPlat": 25,
+        "maxBuyPlat": 10,
+        "median": 25,
+        "minSellPlat": 10,
         "nom": "Overextended",
         "nomFr": "Super-Étendu",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "suivi",
-        "sellOrders": 9,
+        "sellOrders": 13,
         "slug": "overextended",
         "spark": [
-          20,
           20,
           20,
           20,
@@ -5765,37 +5700,37 @@
           27,
           35,
           49,
-          30
+          30,
+          25
         ],
         "trend": "down"
       },
       {
-        "avgTop5": 13.2,
+        "avgTop5": 12.8,
         "buyOrders": 0,
-        "change24h": -2,
-        "change24hPct": -13,
-        "change7d": 0,
-        "change7dPct": 0,
+        "change24h": 1,
+        "change24hPct": 8,
+        "change7d": -1,
+        "change7dPct": -7,
         "high5BuyPlat": [],
         "low5SellPlat": [
+          10,
           12,
-          12,
-          13,
           14,
-          15
+          14,
+          14
         ],
         "maxBuyPlat": null,
-        "median": 13,
-        "minSellPlat": 12,
+        "median": 14,
+        "minSellPlat": 10,
         "nom": "Hunter Munitions",
         "nomFr": "Munitions du Chasseur",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "suivi",
-        "sellOrders": 22,
+        "sellOrders": 16,
         "slug": "hunter_munitions",
         "spark": [
-          10,
           12,
           12,
           12,
@@ -5808,42 +5743,40 @@
           14,
           10,
           15,
-          13
+          13,
+          14
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "alert": "spike",
-        "avgTop5": 15.0,
-        "buyOrders": 1,
-        "change24h": 5,
-        "change24hPct": 50,
-        "change7d": 5,
-        "change7dPct": 50,
-        "high5BuyPlat": [
-          4
-        ],
+        "alert": "drop",
+        "avgTop5": 9.4,
+        "buyOrders": 0,
+        "change24h": -6,
+        "change24hPct": -40,
+        "change7d": -1,
+        "change7dPct": -10,
+        "high5BuyPlat": [],
         "low5SellPlat": [
+          9,
+          9,
+          9,
           10,
-          15,
-          15,
-          15,
-          20
+          10
         ],
-        "maxBuyPlat": 4,
-        "median": 15,
-        "minSellPlat": 10,
+        "maxBuyPlat": null,
+        "median": 9,
+        "minSellPlat": 9,
         "nom": "Blood Rush",
         "nomFr": "Coup de Sang",
         "rang": 0,
         "rangMax": 10,
         "rangRegle": "suivi",
-        "sellOrders": 8,
+        "sellOrders": 14,
         "slug": "blood_rush",
         "spark": [
           10,
           10,
-          10,
           9,
           9,
           10,
@@ -5854,17 +5787,18 @@
           10,
           10,
           10,
-          15
+          15,
+          9
         ],
-        "trend": "up"
+        "trend": "down"
       },
       {
-        "avgTop5": 42.6,
-        "buyOrders": 12,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": 16,
-        "change7dPct": 55,
+        "avgTop5": 47.6,
+        "buyOrders": 9,
+        "change24h": 4,
+        "change24hPct": 9,
+        "change7d": 4,
+        "change7dPct": 9,
         "high5BuyPlat": [
           12,
           12,
@@ -5873,24 +5807,23 @@
           12
         ],
         "low5SellPlat": [
-          30,
           39,
           45,
           49,
-          50
+          50,
+          55
         ],
         "maxBuyPlat": 12,
-        "median": 45,
-        "minSellPlat": 30,
+        "median": 49,
+        "minSellPlat": 39,
         "nom": "Weeping Wounds",
         "nomFr": "Blessures Suintantes",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "suivi",
-        "sellOrders": 8,
+        "sellOrders": 6,
         "slug": "weeping_wounds",
         "spark": [
-          25,
           25,
           40,
           24,
@@ -5903,40 +5836,41 @@
           25,
           89.5,
           45,
-          45
+          45,
+          49
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "avgTop5": 8.4,
-        "buyOrders": 1,
-        "change24h": 1,
-        "change24hPct": 12,
-        "change7d": 1,
-        "change7dPct": 12,
+        "avgTop5": 7.8,
+        "buyOrders": 2,
+        "change24h": -1,
+        "change24hPct": -11,
+        "change7d": 0,
+        "change7dPct": 0,
         "high5BuyPlat": [
-          5
+          5,
+          4
         ],
         "low5SellPlat": [
           6,
           8,
-          9,
-          9,
-          10
+          8,
+          8,
+          9
         ],
         "maxBuyPlat": 5,
-        "median": 9,
+        "median": 8,
         "minSellPlat": 6,
         "nom": "Condition Overload",
         "nomFr": "Surcharge d'État",
         "rang": 0,
         "rangMax": 5,
         "rangRegle": "suivi",
-        "sellOrders": 32,
+        "sellOrders": 29,
         "slug": "condition_overload",
         "spark": [
           7,
-          7,
           8,
           7,
           7,
@@ -5948,43 +5882,43 @@
           7,
           8,
           8,
-          9
+          9,
+          8
         ],
-        "trend": "up"
+        "trend": "down"
       },
       {
-        "avgTop5": 61.2,
-        "buyOrders": 6,
-        "change24h": 1,
-        "change24hPct": 2,
-        "change7d": 5,
-        "change7dPct": 8,
+        "avgTop5": 69.0,
+        "buyOrders": 8,
+        "change24h": 5,
+        "change24hPct": 8,
+        "change7d": 7,
+        "change7dPct": 11,
         "high5BuyPlat": [
           45,
           45,
           45,
           45,
-          31
+          45
         ],
         "low5SellPlat": [
-          55,
-          56,
           65,
-          65,
-          65
+          70,
+          70,
+          70,
+          70
         ],
         "maxBuyPlat": 45,
-        "median": 65,
-        "minSellPlat": 55,
+        "median": 70,
+        "minSellPlat": 65,
         "nom": "Galvanized Aptitude",
         "nomFr": "Aptitude Galvanisée",
         "rang": 10,
         "rangMax": 10,
         "rangRegle": "suivi",
-        "sellOrders": 29,
+        "sellOrders": 15,
         "slug": "galvanized_aptitude",
         "spark": [
-          55,
           60,
           60,
           60,
@@ -5997,43 +5931,42 @@
           70,
           65,
           64,
-          65
+          65,
+          70
         ],
         "trend": "up"
       },
       {
-        "avgTop5": 54.2,
-        "buyOrders": 5,
-        "change24h": -7,
-        "change24hPct": -12,
-        "change7d": -1,
-        "change7dPct": -2,
+        "alert": "spike",
+        "avgTop5": 64.8,
+        "buyOrders": 3,
+        "change24h": 19,
+        "change24hPct": 37,
+        "change7d": 10,
+        "change7dPct": 17,
         "high5BuyPlat": [
-          45,
-          38,
-          36,
-          31,
-          20
+          40,
+          40,
+          40
         ],
         "low5SellPlat": [
           50,
-          50,
-          51,
-          60,
-          60
+          64,
+          70,
+          70,
+          70
         ],
-        "maxBuyPlat": 45,
-        "median": 51,
+        "maxBuyPlat": 40,
+        "median": 70,
         "minSellPlat": 50,
         "nom": "Galvanized Chamber",
         "nomFr": "Chambre Galvanisée",
         "rang": 10,
         "rangMax": 10,
         "rangRegle": "suivi",
-        "sellOrders": 36,
+        "sellOrders": 18,
         "slug": "galvanized_chamber",
         "spark": [
-          60,
           60,
           45,
           60,
@@ -6046,43 +5979,43 @@
           65,
           60,
           58,
-          51
+          51,
+          70
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "avgTop5": 64.0,
+        "avgTop5": 68.0,
         "buyOrders": 8,
-        "change24h": 0,
-        "change24hPct": 0,
-        "change7d": 6,
-        "change7dPct": 10,
+        "change24h": 5,
+        "change24hPct": 8,
+        "change7d": 10,
+        "change7dPct": 17,
         "high5BuyPlat": [
-          35,
-          35,
-          35,
-          35,
-          35
+          41,
+          41,
+          41,
+          41,
+          41
         ],
         "low5SellPlat": [
-          50,
-          65,
-          65,
+          60,
+          70,
+          70,
           70,
           70
         ],
-        "maxBuyPlat": 35,
-        "median": 65,
-        "minSellPlat": 50,
+        "maxBuyPlat": 41,
+        "median": 70,
+        "minSellPlat": 60,
         "nom": "Galvanized Diffusion",
         "nomFr": "Diffusion Galvanisée",
         "rang": 10,
         "rangMax": 10,
         "rangRegle": "suivi",
-        "sellOrders": 22,
+        "sellOrders": 18,
         "slug": "galvanized_diffusion",
         "spark": [
-          65,
           55,
           52,
           65,
@@ -6095,38 +6028,38 @@
           70,
           60,
           65,
-          65
+          65,
+          70
         ],
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "alert": "drop",
-        "avgTop5": 16.0,
+        "alert": "spike",
+        "avgTop5": 15.2,
         "buyOrders": 0,
-        "change24h": -10,
-        "change24hPct": -40,
-        "change7d": 3,
-        "change7dPct": 25,
+        "change24h": 5,
+        "change24hPct": 33,
+        "change7d": 1,
+        "change7dPct": 5,
         "high5BuyPlat": [],
         "low5SellPlat": [
+          6,
           10,
-          15,
-          15,
+          20,
           20,
           20
         ],
         "maxBuyPlat": null,
-        "median": 15,
-        "minSellPlat": 10,
+        "median": 20,
+        "minSellPlat": 6,
         "nom": "Vigilante Armaments",
         "nomFr": "Armement du Vigile",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "suivi",
-        "sellOrders": 11,
+        "sellOrders": 8,
         "slug": "vigilante_armaments",
         "spark": [
-          10,
           15,
           11,
           12,
@@ -6139,38 +6072,37 @@
           20,
           18,
           25,
-          15
+          15,
+          20
         ],
-        "trend": "down"
+        "trend": "up"
       },
       {
         "alert": "drop",
-        "avgTop5": 18.0,
+        "avgTop5": 18.8,
         "buyOrders": 0,
-        "change24h": -9,
-        "change24hPct": -31,
-        "change7d": 2.5,
-        "change7dPct": 14,
+        "change24h": -5.0,
+        "change24hPct": -25,
+        "change7d": -24.5,
+        "change7dPct": -62,
         "high5BuyPlat": [],
         "low5SellPlat": [
           15,
           15,
-          20,
-          20,
-          20
+          15,
+          30
         ],
         "maxBuyPlat": null,
-        "median": 20,
+        "median": 15.0,
         "minSellPlat": 15,
         "nom": "Argon Scope",
         "nomFr": "Viseur à Argon",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "suivi",
-        "sellOrders": 7,
+        "sellOrders": 4,
         "slug": "argon_scope",
         "spark": [
-          10,
           20,
           25,
           15,
@@ -6183,39 +6115,34 @@
           12.5,
           15,
           29,
-          20
+          20,
+          15.0
         ],
         "trend": "down"
       },
       {
-        "alert": "drop",
-        "avgTop5": 47.0,
-        "buyOrders": 1,
-        "change24h": -75.0,
-        "change24hPct": -62,
+        "avgTop5": 370.0,
+        "buyOrders": 0,
+        "change24h": null,
+        "change24hPct": null,
         "change7d": null,
         "change7dPct": null,
-        "high5BuyPlat": [
-          5
-        ],
+        "high5BuyPlat": [],
         "low5SellPlat": [
-          23,
           40,
-          50,
-          75
+          700
         ],
-        "maxBuyPlat": 5,
-        "median": 45.0,
-        "minSellPlat": 23,
+        "maxBuyPlat": null,
+        "median": 370.0,
+        "minSellPlat": 40,
         "nom": "Bladed Rounds",
         "nomFr": "Salves de Lames",
         "rang": 5,
         "rangMax": 5,
         "rangRegle": "suivi",
-        "sellOrders": 4,
+        "sellOrders": 2,
         "slug": "bladed_rounds",
         "spark": [
-          50.0,
           62.0,
           60.0,
           50,
@@ -6228,31 +6155,31 @@
           375.0,
           30,
           120,
-          45.0
+          45.0,
+          370.0
         ],
-        "trend": "down"
+        "trend": null
       },
       {
-        "avgTop5": 44.4,
-        "buyOrders": 2,
-        "change24h": 1,
-        "change24hPct": 2,
-        "change7d": -5,
-        "change7dPct": -10,
+        "avgTop5": 44.8,
+        "buyOrders": 1,
+        "change24h": 0,
+        "change24hPct": 0,
+        "change7d": -10,
+        "change7dPct": -18,
         "high5BuyPlat": [
-          15,
           10
         ],
         "low5SellPlat": [
-          39,
-          44,
+          41,
           45,
           45,
-          49
+          45,
+          48
         ],
-        "maxBuyPlat": 15,
+        "maxBuyPlat": 10,
         "median": 45,
-        "minSellPlat": 39,
+        "minSellPlat": 41,
         "nom": "Hornet Strike",
         "nomFr": "Nuée de Dards",
         "rang": 10,
@@ -6261,7 +6188,6 @@
         "sellOrders": 17,
         "slug": "hornet_strike",
         "spark": [
-          50,
           50,
           60,
           49,
@@ -6274,73 +6200,74 @@
           80,
           49,
           44,
+          45,
           45
         ],
-        "trend": "up"
+        "trend": "flat"
       }
     ],
     "platform": "pc"
   },
   "marketMovers": [
     {
-      "change24h": -75.0,
-      "change24hPct": -62,
-      "median": 45.0,
-      "minSellPlat": 23,
-      "nom": "Bladed Rounds",
-      "nomFr": "Salves de Lames",
-      "rang": 5,
-      "slug": "bladed_rounds"
-    },
-    {
-      "change24h": -20,
-      "change24hPct": -9,
-      "median": 210,
-      "minSellPlat": 200,
+      "change24h": 40,
+      "change24hPct": 19,
+      "median": 250,
+      "minSellPlat": 240,
       "nom": "Arcane Steadfast",
       "nomFr": "Arcane Inébranlable",
       "rang": 5,
       "slug": "arcane_steadfast"
     },
     {
-      "change24h": -19,
-      "change24hPct": -39,
-      "median": 30,
-      "minSellPlat": 25,
-      "nom": "Overextended",
-      "nomFr": "Super-Étendu",
+      "change24h": 20,
+      "change24hPct": 20,
+      "median": 120,
+      "minSellPlat": 95,
+      "nom": "Magus Repair",
+      "nomFr": "Magus Réparation",
       "rang": 5,
-      "slug": "overextended"
+      "slug": "magus_repair"
     },
     {
-      "change24h": -15,
-      "change24hPct": -17,
-      "median": 75,
-      "minSellPlat": 72,
+      "change24h": 20,
+      "change24hPct": 27,
+      "median": 95,
+      "minSellPlat": 80,
       "nom": "Primed Continuity",
       "nomFr": "Continuité Accrue",
       "rang": 10,
       "slug": "primed_continuity"
     },
     {
-      "change24h": -14,
-      "change24hPct": -12,
-      "median": 105,
-      "minSellPlat": 100,
-      "nom": "Melee Duplicate",
-      "nomFr": "Duplication de Mêlée",
-      "rang": 5,
-      "slug": "melee_duplicate"
+      "change24h": 19,
+      "change24hPct": 37,
+      "median": 70,
+      "minSellPlat": 50,
+      "nom": "Galvanized Chamber",
+      "nomFr": "Chambre Galvanisée",
+      "rang": 10,
+      "slug": "galvanized_chamber"
     },
     {
-      "change24h": 11,
-      "change24hPct": 16,
-      "median": 80,
+      "change24h": 15,
+      "change24hPct": 27,
+      "median": 70,
+      "minSellPlat": 60,
+      "nom": "Frost Prime Set",
+      "nomFr": null,
+      "rang": null,
+      "slug": "frost_prime_set"
+    },
+    {
+      "change24h": 15,
+      "change24hPct": 30,
+      "median": 65,
       "minSellPlat": 65,
-      "nom": "Transient Fortitude",
-      "nomFr": "Courage Passager",
-      "rang": 10,
-      "slug": "transient_fortitude"
+      "nom": "Bo Prime Set",
+      "nomFr": null,
+      "rang": null,
+      "slug": "bo_prime_set"
     }
   ],
   "nightwave": {
@@ -6446,35 +6373,35 @@
         "weapon": "Dual Toxocyst"
       }
     ],
-    "updated_utc": "2026-12-16T17:21:01Z"
+    "updated_utc": "2026-12-17T00:08:53Z"
   },
   "scriptVersion": "1.2.0",
   "sortie": {
-    "boss": "Councilor Vay Hek",
-    "endUtc": "2026-12-16T17:00:00.000Z",
-    "faction": "Grineer",
+    "boss": "Raptor",
+    "endUtc": "2026-12-17T17:00:00.000Z",
+    "faction": "Corpus",
     "missions": [
       {
-        "missionType": "Spy",
-        "modifier": "Enemy Elemental Enhancement: Toxin",
-        "node": "Eurasia (Earth)"
-      },
-      {
-        "missionType": "Mobile Defense",
-        "modifier": "Augmented Enemy Armor",
-        "node": "Umbriel (Uranus)"
+        "missionType": "Disruption",
+        "modifier": "Environmental Hazard: Radiation Pockets",
+        "node": "Pavlov (Lua)"
       },
       {
         "missionType": "Rescue",
-        "modifier": "Enemy Physical Enhancement: Slash",
-        "node": "Odin (Mercury)"
+        "modifier": "Enemy Physical Enhancement: Impact",
+        "node": "Elara (Jupiter)"
+      },
+      {
+        "missionType": "Assassination",
+        "modifier": "Enemy Elemental Enhancement: Magnetic",
+        "node": "Naamah (Europa)"
       }
     ]
   },
   "sources": {
     "items_catalog": "ok (3996 objets)",
     "market": "ok",
-    "market_pieces": "ok",
+    "market_pieces": "frais",
     "worldstate": "warframestat"
   },
   "steelPath": {
@@ -6544,7 +6471,7 @@
       }
     ]
   },
-  "updated_utc": "2026-12-16T17:15:22Z",
+  "updated_utc": "2026-12-17T00:06:29Z",
   "voidStorms": {
     "count": 0,
     "list": []
